@@ -30,6 +30,7 @@ jobs:
           npm install --no-save playwright@1
           npx playwright install --with-deps chromium
           CHROME="$(node -e "console.log(require('playwright').chromium.executablePath())")" PLAYWRIGHT="$PWD/node_modules/playwright" node tests/app_test.js
+          CHROME="$(node -e "console.log(require('playwright').chromium.executablePath())")" PLAYWRIGHT="$PWD/node_modules/playwright" node tests/app_full.js
 
   mac:
     needs: test

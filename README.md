@@ -38,7 +38,7 @@ It floats over normal and maximised windows. macOS keeps apps in true full scree
 
 - `artifact/` is an exact copy of the live Claude artifact's files.
 - `scripts/build-web.py` makes `web/` from it: it bundles the fonts (no Google Fonts), loads `app/shim.js` (which answers the toolkit's database calls from the local store) and applies a few small, exact patches for the pop-out window and for writing edits into the JSON files. A patch that no longer matches stops the build, so a changed artifact can't produce a half-working app.
-- `seed/` is the toolkit database as it was when the app was made (201 plugins, 1 project, updates). It's copied into the data folder on the very first launch only; after that the app never touches it.
+- `seed/` is the toolkit database as it was when the app was made (your 201 plugins and the plugin updates list; no projects, so you start fresh). It's copied into the data folder on the very first launch only; after that the app never touches it.
 - `src-tauri/` is the Tauri 2 app: `store.rs` is the file store (same rules as the artifact db: `update` deep-merges nested objects and keeps `null` tombstones), `lib.rs` has the windows, menus and backups.
 - `.github/workflows/build-mac.yml` tests the front end and the store, then builds a universal (Apple Silicon + Intel), ad-hoc signed app on a GitHub macOS runner. Each push to main publishes the build on the Releases page as `app-v<version>`.
 

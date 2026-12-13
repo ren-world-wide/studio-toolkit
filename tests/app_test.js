@@ -13,6 +13,8 @@ const ok = (name, cond, extra) => { results.push([!!cond, name]); console.log((c
 // ---- stand-in for src-tauri (same rules as store.rs) ----
 const COLS = ["plugins", "gear", "updates", "projects", "ideas", "edits"];
 const store = {}; for (const c of COLS) store[c] = JSON.parse(fs.readFileSync(path.join(WEB, "seed", c + ".json"), "utf8"));
+// The release starts with no projects; the tests add one pinned project of their own.
+store.projects["test-mxm6lep1"] = { artist: "test", bpm: 130, checks: {}, created: "2026-12-13T18:32:39.589Z", genre: "rock", inst: ["drums", "bass", "guitars", "vocals", "agt", "keys", "synth", "orch"], na: {}, name: "test", notes: {}, pinned: true, scope: ["recording", "editing", "mixing", "mastering"] };
 let seq = 0; const content = {}; const calls = [];
 const merge = (a, b) => { for (const k in b) { const v = b[k]; if (v && typeof v === "object" && !Array.isArray(v) && a[k] && typeof a[k] === "object" && !Array.isArray(a[k])) merge(a[k], v); else a[k] = v; } };
 const pages = {};

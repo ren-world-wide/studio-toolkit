@@ -1,0 +1,9 @@
+/* Studio Toolkit Mac app additions. Loaded after the toolkit's own styles.
+   Only the timer pop-out window (html.popwin) is styled here: it shows the timer popup
+   alone, filling its own always-on-top window. The main window looks exactly like the artifact. */
+html.popwin,html.popwin body{background:#262626;overflow:hidden}
+html.popwin body::before{display:none}
+html.popwin :is(header.top,nav.tabs,#main,#eod,#kfloat,#kfgrip,#tgrip,#echg,.ktip){display:none!important}
+html.popwin .tpanel{position:fixed;border-radius:0;box-shadow:none!important}
+html.popwin .tpanel .tbar .thead{cursor:default}
+html.popwin .tpanel .tbar .thead b,html.popwin .tpanel .tbar .thead .note,html.popwin .tpanel .tbar .thead .tptot{-webkit-user-select:none;user-select:none}

@@ -1,0 +1,15 @@
+{
+ "_status": {
+  "found": 1,
+  "lastCheck": "2026-12-13"
+ },
+ "dbridge-1-0": {
+  "date": "2026-12-03",
+  "item": "DBridge",
+  "kind": "plugin",
+  "link": "https://www.patreon.com/analogobsession/posts/dbridge-177135976",
+  "note": "Initial release of the DBridge diode-bridge compressor from Analog Obsession.",
+  "read": false,
+  "version": "1.0"
+ }
+}

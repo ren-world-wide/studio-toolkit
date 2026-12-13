@@ -1,0 +1,72 @@
+name: Build Mac app
+
+# Every push to main builds the app and keeps it as a downloadable artifact (Actions tab).
+# Pushing a tag like app-v0.1.0 also publishes it on the Releases page.
+on:
+  push:
+    branches: [main]
+    tags: ["app-v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the web folder from the artifact
+        run: python3 scripts/build-web.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Front-end test (Chromium, Node stands in for the Mac side)
+        run: |
+          npm install --no-save playwright@1
+          npx playwright install --with-deps chromium
+          CHROME="$(node -e "console.log(require('playwright').chromium.executablePath())")" PLAYWRIGHT="$PWD/node_modules/playwright" node tests/app_test.js
+
+  mac:
+    needs: test
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+      - name: Data store tests
+        working-directory: src-tauri
+        run: python3 ../scripts/build-web.py && cargo test --lib
+      - run: npm ci
+      - name: Build (Apple Silicon + Intel, ad-hoc signed)
+        run: npx tauri build --target universal-apple-darwin
+      - name: Collect the disk image
+        run: |
+          mkdir -p dist
+          cp src-tauri/target/universal-apple-darwin/release/bundle/dmg/*.dmg "dist/Studio Toolkit.dmg"
+          ls -la dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Studio-Toolkit-mac
+          path: dist/Studio Toolkit.dmg
+          retention-days: 30
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/app-v')
+        uses: softprops/action-gh-release@v2
+        with:
+          name: Studio Toolkit ${{ github.ref_name }}
+          files: dist/Studio Toolkit.dmg
+          body: |
+            Mac app (Apple Silicon and Intel, macOS 13 or later). Download **Studio.Toolkit.dmg** below.
+            First launch: the app isn't signed by Apple, so see the README for the one-time "Open Anyway" step.

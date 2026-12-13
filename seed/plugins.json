@@ -1,0 +1,5562 @@
+{
+ "ac-1": {
+  "alts": [
+   {
+    "m": "D16 Group",
+    "n": "Decimort 2",
+    "w": "Bit and sample-rate reduction for the same crunch and aliasing."
+   },
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Digital degradation module for the same downsampled crunch."
+   }
+  ],
+  "brand": "Audio Hertz",
+  "category": "Lo-Fi & Creative",
+  "how": "Bit and sample-rate reduction plus saturation",
+  "howLabel": "Degradation method",
+  "hw": "E-mu SP-1200, Akai MPC60",
+  "manual": "https://audiohertz.com/manual-files/Audio-Hertz_AC-1-Manual.pdf",
+  "manualType": "manual",
+  "name": "AC-1",
+  "others": "D16 Decimort",
+  "own": "Ghz Lossy",
+  "sub": "Lo-fi / sample rate",
+  "use": "Crunch and downsampling"
+ },
+ "ada-std-1-stereo-tapped-delay": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Reel ADT",
+    "w": "Short doubling delays for the same widening."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "MicroShift",
+    "w": "Short pitch and time offsets for the same wide doubling."
+   }
+  ],
+  "based": "ADA STD-1",
+  "brand": "Plugin Alliance",
+  "category": "Delay Reverb & Space",
+  "circuit": "Bucket-brigade analog delay",
+  "controls": "Multiple taps, stereo",
+  "era": "Late 1970s",
+  "how": "Multi-tap delay",
+  "howLabel": "Engine",
+  "hw": "Lexicon PCM 42",
+  "manual": "https://files.plugin-alliance.com/products/ada_std-1_stereo_tapped_delay/ada_std-1_stereo_tapped_delay_manual.pdf",
+  "manualType": "manual",
+  "name": "ADA STD-1 Stereo Tapped Delay",
+  "others": "Waves ADT",
+  "own": "AIR Double Track",
+  "sub": "Delay",
+  "use": "Doubling and wide short delays"
+ },
+ "adptr-hype": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "OneKnob Pumper / Brighter",
+    "w": "One-knob excitement tools for similar fast impact."
+   },
+   {
+    "m": "Xfer Records",
+    "n": "OTT",
+    "w": "Free multiband upward and downward compression for the same aggressive excitement."
+   }
+  ],
+  "based": "Algorithmic",
+  "brand": "Plugin Alliance",
+  "category": "Dynamics Tools",
+  "controls": "Compression, harmonics, stereo",
+  "how": "Multiband",
+  "howLabel": "Detection method",
+  "manual": "https://files.plugin-alliance.com/products/adptr_hype/adptr_hype_manual.pdf",
+  "manualType": "manual",
+  "name": "ADPTR Hype",
+  "others": "Waves OneKnob, Xfer OTT",
+  "own": "Saturn 2",
+  "sub": "Multiband",
+  "use": "Excitement, punch, width"
+ },
+ "adptr-metricab": {
+  "alts": [
+   {
+    "m": "Mastering The Mix",
+    "n": "REFERENCE 2",
+    "w": "Level-matched reference comparison for the same job."
+   },
+   {
+    "m": "Sample Magic",
+    "n": "Magic AB 2",
+    "w": "A/B against reference tracks."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "Metering & Mastering",
+  "controls": "A/B switching, analysis",
+  "manual": "https://files.plugin-alliance.com/products/adptr_metricab/adptr_metricab_manual.pdf",
+  "manualType": "manual",
+  "name": "ADPTR MetricAB",
+  "others": "Mastering The Mix REFERENCE",
+  "own": "StreamLiner",
+  "sub": "Metering / referencing",
+  "use": "Comparing with reference tracks"
+ },
+ "adptr-streamliner": {
+  "alts": [
+   {
+    "m": "Nugen Audio",
+    "n": "MasterCheck",
+    "w": "Streaming loudness and codec preview for the same checks."
+   },
+   {
+    "m": "iZotope",
+    "n": "Codec Preview (Ozone)",
+    "w": "Previews how codecs change a master."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "Metering & Mastering",
+  "controls": "Metering",
+  "manual": "https://files.plugin-alliance.com/products/adptr_streamliner/adptr_streamliner_manual.pdf",
+  "manualType": "manual",
+  "name": "ADPTR StreamLiner",
+  "others": "Nugen MasterCheck",
+  "own": "MetricAB",
+  "sub": "Metering / referencing",
+  "use": "Checking streaming loudness and codecs"
+ },
+ "adptr-utopia": {
+  "alts": [
+   {
+    "m": "Eventide",
+    "n": "Blackhole",
+    "w": "Huge, harmonic reverb spaces for similar textural sound design."
+   },
+   {
+    "m": "Valhalla DSP",
+    "n": "Shimmer",
+    "w": "Pitch-shifted reverb for the same harmonic textures."
+   }
+  ],
+  "based": "Spectral algorithm with Signalsmith Audio",
+  "brand": "Plugin Alliance",
+  "category": "Delay Reverb & Space",
+  "circuit": "Digital",
+  "controls": "Tracks and transforms harmonic content",
+  "era": "2025",
+  "how": "Spectral, harmonic-tracking",
+  "howLabel": "Engine",
+  "manual": "https://files.plugin-alliance.com/products/adptr_utopia/adptr_utopia_manual.pdf",
+  "manualType": "manual",
+  "name": "ADPTR Utopia",
+  "others": "Eventide Blackhole",
+  "own": "Supermassive",
+  "sub": "Reverb",
+  "use": "Harmonic, textural reverb"
+ },
+ "ahead": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "Analog-style distortion with drive styles from subtle to pedal-like."
+   },
+   {
+    "m": "Softube",
+    "n": "Saturation Knob",
+    "w": "A free one-knob drive for quick grit."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "controls": "Footswitch bypass, no oversampling",
+  "how": "Pedal-style distortion",
+  "howLabel": "Harmonic character",
+  "name": "AHEAD",
+  "others": "Soundtoys Decapitator",
+  "own": "PEDALz",
+  "sub": "Saturation / color",
+  "use": "Distortion, likely pedal-style"
+ },
+ "air-tape-double-track": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Reel ADT",
+    "w": "Abbey Road-style automatic double tracking for the same vocal and guitar doubling."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "MicroShift",
+    "w": "Pitch-and-time widening for a similar doubled, thicker sound."
+   },
+   {
+    "m": "Waves",
+    "n": "Doubler",
+    "w": "Creates double-tracked copies with pitch and time variation."
+   }
+  ],
+  "based": "Tape double tracking",
+  "brand": "AIR Music Technology",
+  "category": "Saturation & Tape",
+  "controls": "Stereo, modulation, drive",
+  "how": "Delayed, drifting double rather than saturation",
+  "howLabel": "Harmonic character",
+  "hw": "Two tape machines (Abbey Road ADT method)",
+  "manual": "https://cdn.inmusicbrands.com/air/Guides/airtapedoubletrack.pdf",
+  "manualType": "manual",
+  "name": "AIR Tape Double Track",
+  "others": "Waves Reel ADT",
+  "own": "Echo Clock",
+  "sub": "Tape",
+  "use": "Vocal and guitar doubling"
+ },
+ "am-pre": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Radiator",
+    "w": "Tube mixer-style warmth and harmonics with simple tone controls, for the same weight and glow."
+   },
+   {
+    "m": "Arturia",
+    "n": "Pre V76",
+    "w": "Models the Telefunken V76 tube preamp: the same thick tube drive on any source."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Black Box HG-2",
+    "w": "Parallel tube saturation for density and harmonics, usable the same way as AM.pre."
+   }
+  ],
+  "brand": "Audio Hertz",
+  "category": "Preamps",
+  "circuit": "Tube-style",
+  "hw": "UA 2-610, Avalon VT-737sp, Manley VoxBox",
+  "manual": "https://audiohertz.com/product/ampre/",
+  "manualType": "product",
+  "name": "AM.pre",
+  "others": "Soundtoys Radiator",
+  "own": "MythPre, 610-A",
+  "sub": "Preamp",
+  "use": "Tube weight and harmonics"
+ },
+ "anina": {
+  "alts": [
+   {
+    "m": "oeksound",
+    "n": "soothe2",
+    "w": "Dynamic resonance suppression for the same harshness taming."
+   },
+   {
+    "m": "Wavesfactory",
+    "n": "Trackspacer",
+    "w": "Spectral ducking of one track by another, for the same make-room side."
+   }
+  ],
+  "based": "Spectral processor",
+  "brand": "CRQL",
+  "category": "Dynamics Tools",
+  "controls": "Freeze, delta, sidechain, tilt; about 11 ms latency",
+  "era": "2026",
+  "how": "Spectral, 256+ bands",
+  "howLabel": "Detection method",
+  "name": "ANINA",
+  "others": "oeksound soothe2",
+  "own": "ZL Spectrum, SPECOMP",
+  "sub": "Gate / de-esser / resonance / riding",
+  "use": "Taming harsh resonances; ducking space"
+ },
+ "atone": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Abbey Road RS124",
+    "w": "Models the same EMI RS124 tube compressor used at Abbey Road."
+   },
+   {
+    "m": "Pulsar Audio",
+    "n": "Pulsar Mu",
+    "w": "A vari-mu tube compressor with the same gentle, warm program-dependent squeeze."
+   }
+  ],
+  "based": "EMI RS124 (similar to Altec 436C)",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Variable-mu tube",
+  "era": "1960s",
+  "how": "Soft knee; ratio rises with level",
+  "howLabel": "Attack / release character",
+  "hw": "Retro Instruments 176",
+  "manual": "https://www.patreon.com/posts/atone-102446579",
+  "manualType": "product",
+  "name": "ATONE",
+  "others": "Waves Abbey Road RS124",
+  "own": "YALA",
+  "sub": "Vari-mu / tube",
+  "use": "EMI-style tube compression"
+ },
+ "attractor": {
+  "alts": [
+   {
+    "m": "iZotope",
+    "n": "Neutron Transient Shaper",
+    "w": "Multiband attack and sustain shaping."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "SPL Transient Designer Plus",
+    "w": "Separate attack and sustain controls for the same shaping."
+   }
+  ],
+  "based": "Original design",
+  "brand": "Analog Obsession",
+  "category": "Dynamics Tools",
+  "controls": "Low/high EQ, auto compressor, saturation, volume per section, mix. No oversampling",
+  "how": "Envelope difference (attack vs sustain); level-independent",
+  "howLabel": "Detection method",
+  "hw": "SPL Transient Designer",
+  "manual": "https://www.patreon.com/posts/122556016",
+  "manualType": "product",
+  "name": "ATTRACTOR",
+  "others": "iZotope Neutron Transient Shaper",
+  "own": "TRAX",
+  "sub": "Transient shaper",
+  "use": "Shape attack and tail separately"
+ },
+ "bettermaker-bm60": {
+  "alts": [
+   {
+    "m": "Lexicon",
+    "n": "PCM Native Reverb Bundle",
+    "w": "Lexicon's own digital reverbs for the same 80s rooms and plates."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "Lexicon 224",
+    "w": "A classic Lexicon digital reverb model."
+   }
+  ],
+  "based": "Lexicon PCM 60",
+  "brand": "Plugin Alliance",
+  "category": "Delay Reverb & Space",
+  "controls": "Room and plate modes; Time, Length, Contour, Bass, Treble, Predelay, Width, Monofier, Ducker",
+  "era": "1980s",
+  "how": "Digital room and plate algorithms",
+  "howLabel": "Engine",
+  "hw": "Lexicon PCM 70, Lexicon 224",
+  "manual": "https://files.plugin-alliance.com/products/bettermaker_bm60/bettermaker_bm60_manual.pdf",
+  "manualType": "manual",
+  "name": "Bettermaker BM60",
+  "others": "Lexicon PCM Native",
+  "own": "VintageVerb",
+  "sub": "Reverb",
+  "use": "80s digital rooms and plates"
+ },
+ "bettermaker-bus-compressor-dsp": {
+  "alts": [
+   {
+    "m": "Solid State Logic",
+    "n": "SSL Native Bus Compressor 2",
+    "w": "A classic VCA bus compressor for the same mix-bus glue and control."
+   },
+   {
+    "m": "Cytomic",
+    "n": "The Glue",
+    "w": "SSL-style VCA bus compression with a sidechain filter and mix knob."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "Shadow Hills Mastering Compressor",
+    "w": "A colourful bus compressor for the same glue plus character."
+   }
+  ],
+  "based": "Bettermaker Bus Compressor",
+  "brand": "Plugin Alliance",
+  "category": "Compressors",
+  "circuit": "VCA",
+  "controls": "Compression with saturation",
+  "how": "Peak or RMS detection; adjustable attack and release, plus auto release",
+  "howLabel": "Attack / release character",
+  "hw": "SSL G-series bus compressor",
+  "manual": "https://files.plugin-alliance.com/products/bettermaker_bus_compressor/bettermaker_bus_compressor_manual.pdf",
+  "manualType": "manual",
+  "name": "Bettermaker Bus Compressor DSP",
+  "others": "SSL Bus Compressor",
+  "own": "BUSTERse",
+  "sub": "VCA / bus",
+  "use": "Mix bus control and color"
+ },
+ "bettermaker-c502v-dsp": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Weiss DS1-MK3",
+    "w": "Precise mastering compressor and de-esser with M/S, for the same transparent control."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3",
+    "w": "A clean, flexible compressor with M/S, for the same mastering duty."
+   }
+  ],
+  "based": "Bettermaker C502V",
+  "brand": "Plugin Alliance",
+  "category": "Compressors",
+  "circuit": "VCA",
+  "controls": "Three modes, M/S, sidechain high-pass, mix",
+  "how": "Three compressor modes; BM mode has 5-250 ms attack and 10-800 ms release, and one mode has fixed timing",
+  "howLabel": "Attack / release character",
+  "hw": "Elysia alpha compressor",
+  "manual": "https://files.plugin-alliance.com/products/bettermaker_c502v/bettermaker_c502v_manual.pdf",
+  "manualType": "manual",
+  "name": "Bettermaker C502V DSP",
+  "others": "Weiss DS1-MK3",
+  "own": "Bettermaker Bus Compressor",
+  "sub": "VCA / bus",
+  "use": "Mastering and M/S compression"
+ },
+ "black-box-analog-design-hg-q": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "Black Box HG-2",
+    "w": "Same maker's tube saturation unit; often used alongside or instead for the same coloured tone."
+   },
+   {
+    "m": "Kush Audio",
+    "n": "Hammer DSP",
+    "w": "A colourful, broad-stroke EQ with saturation, for the same characterful tone shaping."
+   }
+  ],
+  "based": "Black Box Analog Design HG-Q hardware",
+  "brand": "Plugin Alliance",
+  "category": "EQ",
+  "how": "Hybrid solid-state and tube EQ; each boost band adds its own tube saturation; bands run in series or parallel",
+  "howLabel": "EQ design",
+  "hw": "Black Box HG-Q hardware EQ (the unit it models)",
+  "manual": "https://files.plugin-alliance.com/products/black_box_analog_design_hg-q/black_box_analog_design_hg-q_manual.pdf",
+  "manualType": "manual",
+  "name": "Black Box Analog Design HG-Q",
+  "others": "Plugin Alliance Black Box HG-2",
+  "own": "MasterTone",
+  "sub": "Console / vintage character",
+  "use": "Colored tone shaping"
+ },
+ "blendeq": {
+  "alts": [
+   {
+    "m": "Slate Digital",
+    "n": "Virtual Mix Rack",
+    "w": "Swap Neve-style and API-style EQ modules per track, for the same choice of console flavours."
+   },
+   {
+    "m": "Softube",
+    "n": "Console 1 (software)",
+    "w": "Switch console channel models to change EQ flavour, like blending Neve and API characters."
+   }
+  ],
+  "based": "Neve and API (community)",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Dual-circuit modeling",
+  "controls": "Blendable bands",
+  "how": "Active; blend of two console circuits per band",
+  "howLabel": "EQ design",
+  "hw": "Neve 1073, API 550A",
+  "manual": "https://www.patreon.com/posts/67460087",
+  "manualType": "product",
+  "name": "BLENDEQ",
+  "others": "Slate Virtual Mix Rack EQs",
+  "own": "Frank, MERICA",
+  "sub": "Console / vintage character",
+  "use": "Mixing two console flavors per band"
+ },
+ "britchannel": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Neve 1073 Preamp & EQ Collection",
+    "w": "Same 1073 preamp drive and inductor EQ bands, with UA's preamp and transformer modelling."
+   },
+   {
+    "m": "Waves",
+    "n": "Scheps 73",
+    "w": "1073-style preamp and EQ with extra high-shelf and band choices, for the same quick console tone."
+   },
+   {
+    "m": "Arturia",
+    "n": "Pre 1973",
+    "w": "A 1073-style preamp plus EQ in one window: the same British colour for vocals, drums and bass."
+   }
+  ],
+  "based": "Neve 1073",
+  "brand": "Analog Obsession",
+  "category": "Channel Strips",
+  "circuit": "Discrete Class A transistor, transformers",
+  "controls": "Line and mic inputs, EQ",
+  "era": "1970s",
+  "how": "None (preamp and EQ only)",
+  "howLabel": "Built-in dynamics",
+  "hw": "AMS Neve 1073, Heritage Audio HA73, Warm Audio WA73-EQ, BAE 1073",
+  "manual": "https://www.patreon.com/posts/britbundle-79798060",
+  "manualType": "product",
+  "name": "BritChannel",
+  "others": "UAD Neve 1073, Waves V-EQ",
+  "own": "CHANNEV, BritPre",
+  "sub": "Channel strip",
+  "use": "Console tone on any track: EQ plus preamp"
+ },
+ "britpre": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Neve 1073 Preamp",
+    "w": "The same Neve preamp drive and filtering, modelled by UA."
+   },
+   {
+    "m": "Arturia",
+    "n": "Pre 1973",
+    "w": "1073-style preamp drive with EQ and filters, for the same British grit."
+   },
+   {
+    "m": "Waves",
+    "n": "Scheps 73",
+    "w": "1073-style preamp drive plus EQ, for the same saturation and tone."
+   }
+  ],
+  "based": "Neve-style preamp",
+  "brand": "Analog Obsession",
+  "category": "Preamps",
+  "circuit": "Transistor",
+  "controls": "Preamp with filters",
+  "era": "1970s",
+  "hw": "Neve 1073, Neve 1272, BAE 1272, Heritage Audio HA73",
+  "manual": "https://www.patreon.com/posts/britbundle-79798060",
+  "manualType": "product",
+  "name": "BritPre",
+  "others": "UAD Neve 1073 preamp",
+  "own": "BritChannel",
+  "sub": "Preamp",
+  "use": "British preamp drive with filtering"
+ },
+ "britpressor": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Neve 33609",
+    "w": "A Neve diode-bridge bus compressor: the same thick British colour."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Lindell 354E",
+    "w": "Neve 2254-style diode-bridge compressor for the same British weight."
+   }
+  ],
+  "based": "Neve 2264A",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Diode bridge, discrete Class A, transformers",
+  "era": "1970s",
+  "how": "Two attack settings; stepped release including auto",
+  "howLabel": "Attack / release character",
+  "hw": "Neve 2264A / 32264A, Neve 33609, Heritage Audio HA-609",
+  "manual": "https://www.patreon.com/posts/britbundle-79798060",
+  "manualType": "product",
+  "name": "Britpressor",
+  "others": "UAD Neve 33609, Lindell 354E",
+  "own": "CHANNEV, DBridge",
+  "sub": "Diode bridge",
+  "use": "Thick British color: bus, drums, vocals"
+ },
+ "brusfri": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "NS1",
+    "w": "One-fader noise reduction for the same steady background noise."
+   },
+   {
+    "m": "Acon Digital (Restoration Suite)",
+    "n": "DeNoise",
+    "w": "Adaptive noise reduction for the same steady hiss and hum beds."
+   }
+  ],
+  "brand": "Klevgrand",
+  "category": "Repair & Vocal",
+  "hw": "CEDAR DNS",
+  "manual": "https://cdn.klevgrand.com/manuals/brusfri_docs.pdf",
+  "manualType": "manual",
+  "name": "Brusfri",
+  "others": "Waves NS1",
+  "own": "RX Voice De-noise",
+  "sub": "Repair / noise",
+  "use": "Steady background noise"
+ },
+ "burier": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Saturation Knob",
+    "w": "A free, simple overdrive for the same quick drive."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "Overdrive to heavy distortion with tone shaping."
+   }
+  ],
+  "brand": "KIT Plugins",
+  "category": "Saturation & Tape",
+  "controls": " Saturation, 12 dB/oct resonant low and high cut, mix",
+  "how": "Overdrive to hard distortion",
+  "howLabel": "Harmonic character",
+  "manual": "https://kitplugins.com/products/burier",
+  "manualType": "product",
+  "name": "Burier",
+  "others": "Softube Saturation Knob",
+  "own": "IVGI2",
+  "sub": "Saturation / color",
+  "use": "Free overdrive to distortion"
+ },
+ "busterse": {
+  "alts": [
+   {
+    "m": "Solid State Logic",
+    "n": "SSL Native Bus Compressor 2",
+    "w": "SSL's own G-series-style bus compressor: the same glue on mix and drum buses."
+   },
+   {
+    "m": "Cytomic",
+    "n": "The Glue",
+    "w": "An SSL-style VCA bus compressor with the same glue and pump."
+   },
+   {
+    "m": "Waves",
+    "n": "SSL G-Master Buss Compressor",
+    "w": "Another G-series bus compressor model."
+   }
+  ],
+  "based": "SSL G-series bus compressor",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "VCA",
+  "controls": "Sidechain filter and transient options",
+  "era": "1980s",
+  "how": "Stepped attack 0.1-30 ms; stepped or auto release",
+  "howLabel": "Attack / release character",
+  "hw": "API 2500, Smart Research C2",
+  "manual": "https://www.patreon.com/posts/busterse-42658623",
+  "manualType": "product",
+  "name": "BUSTERse",
+  "others": "SSL Bus Compressor 2, The Glue",
+  "own": "Bettermaker Bus Compressor, TheBus",
+  "sub": "VCA / bus",
+  "use": "Mix and drum bus glue"
+ },
+ "bx-cleansweep-pro": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "Steep, clean high- and low-pass filters with any slope for the same fast cleanup."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Volcano 3",
+    "w": "A dedicated filter plugin with the same quick high/low-pass shaping."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "EQ",
+  "controls": "HPF, LPF, resonance",
+  "how": "Digital high/low-pass filters",
+  "howLabel": "EQ design",
+  "manual": "https://files.plugin-alliance.com/products/bx_cleansweep_pro/bx_cleansweep_pro_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_cleansweep Pro",
+  "others": "FabFilter Pro-Q filters",
+  "own": "UADx Pultec HLF-3C",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Fast high/low-pass cleanup"
+ },
+ "bx-console-amek-200": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "AMEK EQ 200",
+    "w": "The EQ section on its own, with the same circuit, for when you don't need the whole strip."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "bx_console N",
+    "w": "The same bx_console engine with channel-to-channel variation, on a Neve-designed console instead."
+   },
+   {
+    "m": "Waves",
+    "n": "Scheps Omni Channel 2",
+    "w": "A clean, modern all-in-one strip for the same detailed tracking and bus work."
+   }
+  ],
+  "based": "AMEK EQ 200 and AMEK Mastering Compressor, plus the bx_console AMEK 9099 gate/expander (not a single console)",
+  "brand": "Plugin Alliance",
+  "category": "Channel Strips",
+  "era": "1980s (EQ and compressor)",
+  "how": "AMEK Mastering Compressor (RMS detection, soft-knee option) plus expander/gate",
+  "howLabel": "Built-in dynamics",
+  "hw": "AMEK 9098 EQ and compressor (the later Neve-designed AMEK line)",
+  "manual": "https://files.plugin-alliance.com/products/bx_console_amek_200/bx_console_amek_200_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_console AMEK 200",
+  "others": "AMEK EQ 200",
+  "own": "bx_console AMEK 9099",
+  "sub": "Channel strip",
+  "use": "Clean, detailed strip or mix bus work"
+ },
+ "bx-console-amek-9099": {
+  "alts": [
+   {
+    "m": "Solid State Logic",
+    "n": "SSL Native Channel Strip 2",
+    "w": "A modern console strip with EQ, dynamics and filters for the same clean, finished tone."
+   },
+   {
+    "m": "Waves",
+    "n": "Scheps Omni Channel 2",
+    "w": "A flexible modern strip that covers the same do-it-all channel job."
+   }
+  ],
+  "based": "AMEK 9098-family console",
+  "brand": "Plugin Alliance",
+  "category": "Channel Strips",
+  "circuit": "Solid-state",
+  "controls": "EQ, dynamics, filters",
+  "era": "1990s",
+  "how": "Compressor and gate section",
+  "howLabel": "Built-in dynamics",
+  "hw": "AMEK 9098 EQ and compressor, Rupert Neve Designs Shelford Channel",
+  "manual": "https://files.plugin-alliance.com/products/bx_console_amek_9099/bx_console_amek_9099_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_console AMEK 9099",
+  "others": "SSL Native 9000 J, Lindell strips",
+  "own": "bx_console AMEK 200",
+  "sub": "Channel strip",
+  "use": "Polished modern console strip"
+ },
+ "bx-console-ssl-4000-e": {
+  "alts": [
+   {
+    "m": "Solid State Logic",
+    "n": "SSL Native Channel Strip 2",
+    "w": "SSL's own E/G-style strip: the same punchy EQ, gate and compressor workflow."
+   },
+   {
+    "m": "Waves",
+    "n": "SSL E-Channel",
+    "w": "A classic E-series strip model with the same aggressive EQ and channel dynamics."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "SSL 4000 E Channel Strip",
+    "w": "Another E-console model with preamp drive, for the same punch on drums, vocals and guitars."
+   }
+  ],
+  "based": "Solid State Logic SL 4000 E console",
+  "brand": "Plugin Alliance",
+  "category": "Channel Strips",
+  "circuit": "IC op-amps, VCA dynamics",
+  "controls": "HP/LP filters, 4-band EQ, compressor, gate/expander, channel variation",
+  "era": "Late 1970s-80s",
+  "how": "VCA compressor/limiter plus expander/gate",
+  "howLabel": "Built-in dynamics",
+  "hw": "SSL 4000 E console, SSL XLogic E Signature Channel, SSL E-series 500 EQ",
+  "manual": "https://files.plugin-alliance.com/products/bx_console_ssl_4000_e/bx_console_ssl_4000_e_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_console SSL 4000 E",
+  "others": "SSL Native Channel Strip, Waves SSL E-Channel",
+  "own": "SSQ, bx_console SSL 9000 J",
+  "sub": "Channel strip",
+  "use": "Punchy tracking and mix strip: drums, vocals, guitars"
+ },
+ "bx-console-ssl-9000-j": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "bx_console SSL 4000 G",
+    "w": "Sister console from the same maker: a little cleaner than the E, between E and J in character."
+   },
+   {
+    "m": "Waves",
+    "n": "SSL G-Channel",
+    "w": "Later SSL G-series channel: cleaner and more refined, like the J."
+   },
+   {
+    "m": "Solid State Logic",
+    "n": "SSL Native Channel Strip 2",
+    "w": "SSL's modern strip with the clean, wide channel EQ and dynamics."
+   }
+  ],
+  "based": "Solid State Logic SL 9000 J console",
+  "brand": "Plugin Alliance",
+  "category": "Channel Strips",
+  "circuit": "SuperAnalogue solid-state, VCA dynamics",
+  "controls": "Filters, EQ, compressor, gate, channel variation",
+  "era": "1990s",
+  "how": "VCA compressor/limiter plus expander/gate",
+  "howLabel": "Built-in dynamics",
+  "hw": "SSL 9000 J console, SSL VHD preamp",
+  "manual": "https://files.plugin-alliance.com/products/bx_console_ssl_9000_j/bx_console_ssl_9000_j_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_console SSL 9000 J",
+  "others": "SSL Native 9000 J",
+  "own": "bx_console SSL 4000 E",
+  "sub": "Channel strip",
+  "use": "Cleaner, wider SSL sound"
+ },
+ "bx-digital-v3": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "Precise parametric EQ with M/S and dynamic bands, for the same mixing and mastering jobs."
+   },
+   {
+    "m": "Sonnox",
+    "n": "Oxford EQ",
+    "w": "Accurate, clean EQ used widely in mastering, for the same transparent moves."
+   },
+   {
+    "m": "Softube",
+    "n": "Weiss EQ1",
+    "w": "A mastering-grade parametric EQ with M/S and dynamic modes, for the same precise mastering EQ."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "EQ",
+  "controls": "M/S EQ, mono maker, stereo width",
+  "how": "Digital M/S parametric with dynamic bands",
+  "howLabel": "EQ design",
+  "manual": "https://files.plugin-alliance.com/products/bx_digital_v3/bx_digital_v3_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_digital V3",
+  "others": "FabFilter Pro-Q 4",
+  "own": "OAQ, Ghz Midside 3",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Precise M/S mixing and mastering EQ"
+ },
+ "bx-digital-v3-mix": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "A precise, clean parametric EQ with M/S, for the same quick mix moves."
+   },
+   {
+    "m": "Sonnox",
+    "n": "Oxford EQ",
+    "w": "A clean, accurate mix EQ for the same precise work."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "EQ",
+  "controls": "M/S EQ",
+  "how": "Digital M/S parametric",
+  "howLabel": "EQ design",
+  "manual": "https://www.plugin-alliance.com/products/bx_digital-v3",
+  "manualType": "product",
+  "name": "bx_digital V3 mix",
+  "others": "FabFilter Pro-Q 4",
+  "own": "bx_digital V3",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Lighter mix version of V3"
+ },
+ "bx-paneq": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "Per-band left/right and mid/side processing lets you shift parts of the spectrum across the image."
+   },
+   {
+    "m": "iZotope",
+    "n": "Ozone Imager",
+    "w": "Multiband stereo width control, for the same frequency-dependent stereo moves."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "EQ",
+  "controls": "Frequency-dependent panning",
+  "how": "Digital EQ that pans each band",
+  "howLabel": "EQ design",
+  "manual": "https://files.plugin-alliance.com/products/bx_paneq/bx_paneq_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_panEQ",
+  "others": "Waves S1",
+  "own": "Ghz Panpot 3",
+  "sub": "Digital / dynamic / surgical",
+  "use": "EQ-based panning"
+ },
+ "bx-rooms": {
+  "alts": [
+   {
+    "m": "Valhalla DSP",
+    "n": "ValhallaRoom",
+    "w": "Natural rooms for the same room reverb role."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-R 2",
+    "w": "Realistic reverb with tone control for the same rooms."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "Delay Reverb & Space",
+  "controls": "M/S",
+  "how": "Algorithmic room",
+  "howLabel": "Engine",
+  "manual": "https://files.plugin-alliance.com/products/bx_rooms/bx_rooms_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_rooMS",
+  "others": "Valhalla Room",
+  "own": "VintageVerb",
+  "sub": "Reverb",
+  "use": "Room reverb with M/S control"
+ },
+ "bx-stereomaker": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PS22",
+    "w": "Mono-to-stereo spreading for the same job."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "MicroShift",
+    "w": "Widening from a mono source."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "Modulation Pitch & Stereo",
+  "how": "Stereo widening from mono",
+  "howLabel": "Modulation method",
+  "manual": "https://files.plugin-alliance.com/products/bx_stereomaker/bx_stereomaker_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_stereomaker",
+  "others": "Waves PS22",
+  "own": "StereoSavage",
+  "sub": "Stereo / panning / sub",
+  "use": "Mono to stereo"
+ },
+ "bx-subsynth": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "LoAir",
+    "w": "Subharmonic generation for the same added sub."
+   },
+   {
+    "m": "Waves",
+    "n": "RBass",
+    "w": "Harmonic bass instead of true sub: a different route to more low end."
+   }
+  ],
+  "based": "Subharmonic synthesizer (dbx style)",
+  "brand": "Plugin Alliance",
+  "category": "Modulation Pitch & Stereo",
+  "controls": "Sub bands, drive",
+  "how": "Subharmonic generation",
+  "howLabel": "Modulation method",
+  "hw": "dbx 120A Subharmonic Synthesizer",
+  "manual": "https://files.plugin-alliance.com/products/bx_subsynth/bx_subsynth_manual.pdf",
+  "manualType": "manual",
+  "name": "bx_subsynth",
+  "others": "Waves LoAir",
+  "own": "LOVEND",
+  "sub": "Stereo / panning / sub",
+  "use": "Adding sub to kick and bass"
+ },
+ "bxq": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "Dangerous BAX EQ Master",
+    "w": "Models the same Dangerous BAX hardware: wide, gentle shelves and filters."
+   },
+   {
+    "m": "Softube",
+    "n": "Tonelux Tilt",
+    "w": "A one-knob tilt for the same broad bus and master balance."
+   }
+  ],
+  "based": "Dangerous Music BAX EQ",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Solid-state",
+  "era": "2010s",
+  "how": "Baxandall shelves, stepped; L/R and M/S",
+  "howLabel": "EQ design",
+  "hw": "Kush Clariphonic",
+  "manual": "https://www.patreon.com/posts/35000375",
+  "manualType": "product",
+  "name": "BXQ",
+  "others": "Plugin Alliance Dangerous BAX",
+  "own": "MAXBAX, MasterTone",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Broad tone on bus and master"
+ },
+ "channev": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Neve 88RS Channel Strip",
+    "w": "A full Neve console channel with preamp, EQ and dynamics in one: the same complete-channel workflow."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "Neve 1081 EQ",
+    "w": "Models the 1081 EQ module type that CHANNEV's EQ section resembles."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Lindell 80 Series",
+    "w": "A Neve 80-series-style strip with preamp, EQ and compressor, for the same big British console sound."
+   }
+  ],
+  "based": "Neve 8028 console (modules look like 1272 pre, 1081 EQ, 2264 comp)",
+  "brand": "Analog Obsession",
+  "category": "Channel Strips",
+  "circuit": "Discrete Class A transistor",
+  "controls": "Also has de-esser and tape saturator modules",
+  "era": "1970s",
+  "how": "Diode-bridge compressor/limiter, de-esser",
+  "howLabel": "Built-in dynamics",
+  "hw": "AMS Neve 1081, Neve 1272, Neve 2264A",
+  "name": "CHANNEV",
+  "others": "UAD Neve 88RS, Lindell 80 Series",
+  "own": "BritChannel, Britpressor",
+  "sub": "Channel strip",
+  "use": "Full British console channel"
+ },
+ "cite": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Aphex Vintage Aural Exciter",
+    "w": "A high-frequency exciter for the same added sparkle and clarity."
+   },
+   {
+    "m": "Slate Digital",
+    "n": "Fresh Air",
+    "w": "A free high-frequency enhancer for the same 'air' lift."
+   },
+   {
+    "m": "iZotope",
+    "n": "Exciter (Ozone)",
+    "w": "Multiband harmonic excitement for the same brightness without plain EQ boosts."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "how": "Generated high harmonics (exciter)",
+  "howLabel": "Harmonic character",
+  "hw": "Aphex Aural Exciter, BBE Sonic Maximizer",
+  "manual": "https://www.patreon.com/posts/105307600",
+  "manualType": "product",
+  "name": "CITE",
+  "others": "Waves Aphex Vintage Aural Exciter, Slate Fresh Air",
+  "own": "Maag EQ2",
+  "sub": "Saturation / color",
+  "use": "High-frequency enhancement"
+ },
+ "combox": {
+  "alts": [
+   {
+    "m": "Slate Digital",
+    "n": "Virtual Console Collection (US A mode)",
+    "w": "An American API-style console emulation for the same console colour on every track."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Lindell 50 Series",
+    "w": "API-style preamp section with drive, for the same American console grit."
+   },
+   {
+    "m": "Softube",
+    "n": "Console 1 American Class A",
+    "w": "An American console channel model with the same punchy preamp colour."
+   }
+  ],
+  "based": "API-style (community)",
+  "brand": "Analog Obsession",
+  "category": "Preamps",
+  "hw": "API 512c, API 3124+, Warm Audio WA-12",
+  "manual": "https://www.patreon.com/posts/american-bundle-55358141",
+  "manualType": "product",
+  "name": "COMBOX",
+  "others": "Waves NLS",
+  "own": "API Vision",
+  "sub": "Preamp",
+  "use": "American console preamp color"
+ },
+ "comeback-kid": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "EchoBoy",
+    "w": "Versatile delay with many echo styles for the same everyday duty."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Timeless 3",
+    "w": "Flexible delay with filters and modulation."
+   }
+  ],
+  "brand": "BABY Audio",
+  "category": "Delay Reverb & Space",
+  "how": "Digital delay",
+  "howLabel": "Engine",
+  "hw": "Boss DM-2, Roland RE-201 Space Echo",
+  "manual": "https://babyaud.io/docs/comeback-kid-manual",
+  "manualType": "manual",
+  "name": "Comeback Kid",
+  "others": "Soundtoys EchoBoy",
+  "own": "Echo Clock",
+  "sub": "Delay",
+  "use": "Everyday delay on vocals and instruments"
+ },
+ "comper": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Drawmer S73",
+    "w": "Several compression stages in one, for the same serial compression approach."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3",
+    "w": "Multiple compressor styles (clean, opto, punch, bus) to stack or choose from."
+   }
+  ],
+  "based": "Several circuits (community: VCA, FET, opto)",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "controls": "Switchable and blendable circuits",
+  "how": "Depends on the selected circuit",
+  "howLabel": "Attack / release character",
+  "hw": "Empirical Labs Distressor",
+  "manual": "https://www.patreon.com/posts/comper-74729047",
+  "manualType": "product",
+  "name": "COMPER",
+  "others": "Softube Drawmer S73",
+  "own": "Zip, Cenozoix",
+  "sub": "Multi-mode / modern",
+  "use": "Serial compression in one slot"
+ },
+ "convology-xt": {
+  "alts": [
+   {
+    "m": "Audio Ease",
+    "n": "Altiverb",
+    "w": "Convolution of real spaces and gear for the same realistic reverb."
+   },
+   {
+    "m": "Waves",
+    "n": "IR-1",
+    "w": "Waves IR-1 is another convolution reverb for real spaces."
+   }
+  ],
+  "based": "Impulse responses",
+  "brand": "Impulse Record",
+  "category": "Delay Reverb & Space",
+  "how": "Convolution",
+  "howLabel": "Engine",
+  "manual": "https://s3.us-east-1.amazonaws.com/wavearts-cms/downloads/docs/Convology%20XT%20Manual.pdf",
+  "manualType": "manual",
+  "name": "Convology XT",
+  "others": "Audio Ease Altiverb",
+  "own": "InspirataLite",
+  "sub": "Reverb",
+  "use": "Real spaces and captured gear"
+ },
+ "core-comp": {
+  "alts": [
+   {
+    "m": "Empirical Labs",
+    "n": "Arousor",
+    "w": "A modern, flexible compressor with saturation and parallel mix, for the same smooth-to-aggressive range."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3",
+    "w": "Many compressor styles and a mix knob for the same parallel drums and 808s."
+   }
+  ],
+  "based": "Not a specific unit",
+  "brand": "KIT Plugins",
+  "category": "Compressors",
+  "circuit": "Transformer modeling",
+  "controls": "Body tone control, Crush mode (all-buttons style)",
+  "era": "2020s",
+  "how": "Adjustable attack and release; Crush mode fixes a fast attack and slow release",
+  "howLabel": "Attack / release character",
+  "manual": "https://kitplugins.com/products/core-compressor",
+  "manualType": "product",
+  "name": "CORE Comp",
+  "others": "Empirical Labs Arousor",
+  "own": "FETish",
+  "sub": "Multi-mode / modern",
+  "use": "Smooth to aggressive; parallel drums and 808s"
+ },
+ "core-eq": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "A clean, fast parametric EQ for the same quick, transparent tone shaping."
+   },
+   {
+    "m": "Solid State Logic",
+    "n": "SSL Native Channel Strip 2",
+    "w": "A simple, transparent channel EQ for the same quick moves."
+   }
+  ],
+  "based": "Not a specific unit",
+  "brand": "KIT Plugins",
+  "category": "EQ",
+  "controls": "4 bands (2 parametric mids, low and high shelf or peak), HP and LP filters",
+  "era": "2022",
+  "how": "Digital 4-band parametric",
+  "howLabel": "EQ design",
+  "manual": "https://kitplugins.com/products/core-eq",
+  "manualType": "product",
+  "name": "CORE EQ",
+  "others": "SSL channel EQs",
+  "own": "TDR VOS SlickEQ",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Quick, transparent tone shaping"
+ },
+ "dbcomp": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "dbx 160",
+    "w": "Models the same dbx 160 VCA compressor."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "dbx 160 Compressor/Limiter",
+    "w": "Another 160 model for the same punchy drum and bass control."
+   }
+  ],
+  "based": "dbx 160",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "VCA, RMS detection",
+  "controls": "Compressor / limiter",
+  "era": "1970s",
+  "how": "Program-dependent RMS timing; no attack/release knobs",
+  "howLabel": "Attack / release character",
+  "hw": "dbx 160A",
+  "manual": "https://www.patreon.com/posts/dbcomp-56933944",
+  "manualType": "product",
+  "name": "dBComp",
+  "others": "Waves dbx 160",
+  "own": "BUSTERse",
+  "sub": "VCA / bus",
+  "use": "Drum punch, bass control"
+ },
+ "dbridge": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Neve 33609",
+    "w": "A British diode-bridge compressor with the same thick, controlled sound."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Lindell 354E",
+    "w": "A Neve-style diode-bridge compressor for the same versatile British control."
+   }
+  ],
+  "based": "Diode-bridge design inspired by British units",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Diode bridge",
+  "controls": "Ratio 1.5-6, threshold 0 to -64 dB, sidechain filter 10-200 Hz, make-up, mix",
+  "how": "Attack 0.1-30 ms; release 100-1500 ms plus 2 auto modes",
+  "howLabel": "Attack / release character",
+  "hw": "Neve 33609, Neve 2254, Heritage Audio HA-609",
+  "manual": "https://www.patreon.com/analogobsession/posts/dbridge-177135976",
+  "manualType": "product",
+  "name": "DBridge",
+  "others": "Neve 33609, 2254 emulations",
+  "own": "Britpressor",
+  "sub": "Diode bridge",
+  "use": "Versatile diode-bridge control (released Dec 2026)"
+ },
+ "diodecrush": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Neve 33609",
+    "w": "Diode-bridge compression pushed hard gets the same thick, saturated squash."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Devil-Loc Deluxe",
+    "w": "A smash-it compressor for the same parallel crush and pump."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "For the dirt side of DiodeCrush: saturation to blend in."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Diode bridge, fully passive",
+  "controls": "Gain, output, mix, bypass",
+  "how": "Fixed heavy timing; no attack/release controls",
+  "howLabel": "Attack / release character",
+  "hw": "Neve 33609, Heritage Audio HA-609",
+  "manual": "https://www.patreon.com/analogobsession/posts/diodecrush-171393011",
+  "manualType": "product",
+  "name": "DiodeCrush",
+  "others": "Crush-style comps",
+  "own": "Britpressor",
+  "sub": "Diode bridge",
+  "use": "Parallel smash, sustain, pump, dirt"
+ },
+ "distox": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "Several distortion flavours in one, for the same multi-style grit."
+   },
+   {
+    "m": "iZotope",
+    "n": "Trash",
+    "w": "Many distortion types with filtering, for the same range of flavours."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "how": "Seven distortion flavours",
+  "howLabel": "Harmonic character",
+  "name": "Distox",
+  "others": "Soundtoys Decapitator",
+  "own": "Saturn 2",
+  "sub": "Saturation / color",
+  "use": "Multi-flavor distortion"
+ },
+ "drgate": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-G",
+    "w": "A detailed gate/expander for the same drum gating."
+   },
+   {
+    "m": "Waves",
+    "n": "C1 Gate",
+    "w": "A simple gate with sidechain filtering for drum mics."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Dynamics Tools",
+  "controls": "Drum-specific gate",
+  "how": "Threshold gate",
+  "howLabel": "Detection method",
+  "hw": "Drawmer DS201, Allison Kepex",
+  "manual": "https://www.patreon.com/posts/116225259",
+  "manualType": "product",
+  "name": "DrGate",
+  "others": "FabFilter Pro-G",
+  "own": "Unfiltered Audio G8",
+  "sub": "Gate / de-esser / resonance / riding",
+  "use": "Gating drum mics"
+ },
+ "dynassist": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Vocal Rider",
+    "w": "Automatic vocal level riding for the same job."
+   }
+  ],
+  "brand": "NoiseWorks",
+  "category": "Repair & Vocal",
+  "manual": "https://noiseworksaudio.com/manual/dynassist",
+  "manualType": "manual",
+  "name": "DynAssist",
+  "others": "Waves Vocal Rider",
+  "sub": "Tuning / leveling",
+  "use": "Vocal and dialogue level riding"
+ },
+ "dynassist-ara": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Vocal Rider",
+    "w": "Automatic vocal level riding for the same job."
+   }
+  ],
+  "brand": "NoiseWorks",
+  "category": "Repair & Vocal",
+  "manual": "https://noiseworksaudio.com/manual/dynassist",
+  "manualType": "manual",
+  "name": "DynAssist (ARA)",
+  "others": "Waves Vocal Rider",
+  "sub": "Tuning / leveling",
+  "use": "Same, ARA version"
+ },
+ "echo-clock": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "EchoBoy",
+    "w": "Analog-style echoes with extras for the same character delay."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Timeless 3",
+    "w": "Flexible delay with modulation and filters."
+   }
+  ],
+  "brand": "Audio Hertz",
+  "category": "Delay Reverb & Space",
+  "controls": "Delay, chorus, reverb, saturation",
+  "how": "Analog-style delay",
+  "howLabel": "Engine",
+  "hw": "Boss DM-2, Electro-Harmonix Memory Man",
+  "manual": "https://audiohertz.com/manual-files/Audio-Hertz_Echo-Clock-Manual.pdf",
+  "manualType": "manual",
+  "name": "Echo Clock",
+  "others": "Soundtoys EchoBoy",
+  "own": "Galaxy",
+  "sub": "Delay",
+  "use": "Analog-style echo with extras"
+ },
+ "edcomp": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "API 2500",
+    "w": "Its Thrust filter changes which frequencies drive the compressor: the same frequency-focused idea."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3",
+    "w": "Sidechain EQ shapes what the compressor reacts to, for the same frequency focus."
+   }
+  ],
+  "based": "Pre-emphasis / de-emphasis design",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "how": "Detection weighted by emphasis curve",
+  "howLabel": "Attack / release character",
+  "hw": "Empirical Labs Distressor",
+  "manual": "https://www.patreon.com/posts/129902016",
+  "manualType": "product",
+  "name": "EDComp",
+  "others": "API Thrust-style comps",
+  "own": "TDR Kotelnikov",
+  "sub": "Multi-mode / modern",
+  "use": "Frequency-focused compression"
+ },
+ "eqprofiler": {
+  "alts": [
+   {
+    "m": "iZotope",
+    "n": "Ozone Match EQ",
+    "w": "Captures one sound's EQ curve and applies it to another, like profiling an EQ curve."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4 EQ Match",
+    "w": "Matches the spectrum of a reference, for the same curve capture."
+   },
+   {
+    "m": "Acustica Audio",
+    "n": "Acustica Audio EQs",
+    "w": "Sampled hardware EQs: another way to get a hardware EQ's curve into the box."
+   }
+  ],
+  "based": "Captures your own EQ",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "controls": "Capture and Clone modes, frequency response view",
+  "how": "Captures and clones an EQ curve",
+  "howLabel": "EQ design",
+  "manual": "https://www.patreon.com/analogobsession/posts/eqprofiler-170334240",
+  "manualType": "product",
+  "name": "EQProfiler",
+  "others": "Acustica / match EQs",
+  "own": "ZL Equalizer 2",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Capturing a hardware or CPU-heavy EQ curve"
+ },
+ "fan": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "MondoMod",
+    "w": "Modulation and movement for keys, guitars and vocals."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "PhaseMistress",
+    "w": "Phaser movement for similar motion."
+   }
+  ],
+  "brand": "Audio Hertz",
+  "category": "Modulation Pitch & Stereo",
+  "controls": "4 classic modes plus Fan effect",
+  "how": "Delay (chorus), pitch (vibrato), volume (tremolo), rotary",
+  "howLabel": "Modulation method",
+  "hw": "Leslie 122 speaker, Boss CE-2, Fender amp tremolo",
+  "manual": "https://audiohertz.com/manual-files/Audio-Hertz_FAN-Manual.pdf",
+  "manualType": "manual",
+  "name": "FAN",
+  "others": "Soundtoys MondoMod",
+  "own": "Trem Control",
+  "sub": "Modulation / pitch",
+  "use": "Movement on keys, guitars, vocals"
+ },
+ "fermenter": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Little AlterBoy",
+    "w": "Formant and pitch shifting for the same strange timbre changes."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Crystallizer",
+    "w": "Granular pitch-reverse echoes for similarly odd textures."
+   }
+  ],
+  "based": "Original algorithm",
+  "brand": "Nudist Audio",
+  "category": "Lo-Fi & Creative",
+  "controls": "Zero latency, self-modulation",
+  "era": "2026",
+  "how": "Timbre (formant) shifting",
+  "howLabel": "Degradation method",
+  "manual": "https://www.nudistaudio.com/fermenter",
+  "manualType": "product",
+  "name": "Fermenter",
+  "others": "Soundtoys Little AlterBoy",
+  "own": "Warp",
+  "sub": "Filter / weird",
+  "use": "Strange timbre shifts on vocals, instruments"
+ },
+ "fetcb": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "FET Compressor",
+    "w": "A coloured FET compressor for the same fast, characterful control."
+   },
+   {
+    "m": "Waves",
+    "n": "CLA-76",
+    "w": "FET compression with the same bite and colour."
+   }
+  ],
+  "based": "Trident CB9146",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "FET",
+  "era": "1970s",
+  "how": "Fast FET response",
+  "howLabel": "Attack / release character",
+  "hw": "UA 1176LN",
+  "manual": "https://www.patreon.com/posts/92444426",
+  "manualType": "product",
+  "name": "FetCB",
+  "others": "Softube FET",
+  "own": "FETish",
+  "sub": "FET",
+  "use": "Colored FET compression"
+ },
+ "fetdrive": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "Black Box HG-2",
+    "w": "Colouring saturation without obvious compression."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "Drive and edge with tone controls."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "1176 (input drive)",
+    "w": "Driving an 1176 model hard at low ratio gives a similar edge."
+   }
+  ],
+  "based": "1176 saturation stage (UREI-derived)",
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "circuit": "FET / transistor stage",
+  "era": "1960s base",
+  "how": "FET/transistor drive without compression",
+  "howLabel": "Harmonic character",
+  "hw": "UA 1176LN (driven hard)",
+  "manual": "https://www.patreon.com/posts/fet-bundle-51962024",
+  "manualType": "product",
+  "name": "FetDrive",
+  "others": "Black Box HG-2, Soundtoys Decapitator",
+  "own": "FETish",
+  "sub": "Saturation / color",
+  "use": "Edge without compression"
+ },
+ "fetish": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-76",
+    "w": "Models the 1176 for the same fast, aggressive FET compression."
+   },
+   {
+    "m": "Arturia",
+    "n": "Comp FET-76",
+    "w": "Another 1176 model for the same vocal and drum duty."
+   }
+  ],
+  "based": "UREI / Universal Audio 1176",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "FET gain reduction",
+  "controls": "Classic 1176 workflow plus extra features",
+  "era": "Late 1960s",
+  "how": "Very fast (microsecond) attack; adjustable attack and release",
+  "howLabel": "Attack / release character",
+  "hw": "UA 1176LN, Purple Audio MC77, Warm Audio WA76, Black Lion Seventeen",
+  "manual": "https://www.patreon.com/posts/fet-bundle-51962024",
+  "manualType": "product",
+  "name": "FETish",
+  "others": "Waves CLA-76",
+  "own": "UADx 1176 set",
+  "sub": "FET",
+  "use": "Vocals, drums, bass: fast and aggressive"
+ },
+ "fetsnap": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "SPL Transient Designer Plus",
+    "w": "Attack and sustain shaping without threshold: the same adding or softening of hits."
+   }
+  ],
+  "based": "1176 with modified sidechain (UREI-derived)",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "FET",
+  "era": "1960s base",
+  "how": "Attack shaping through a modified sidechain",
+  "howLabel": "Attack / release character",
+  "hw": "UA 1176LN, SPL Transient Designer",
+  "manual": "https://www.patreon.com/posts/fet-bundle-51962024",
+  "manualType": "product",
+  "name": "FetSnap",
+  "others": "SPL Transient Designer",
+  "own": "TRAX",
+  "sub": "FET",
+  "use": "Adding or softening attack"
+ },
+ "fiver": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "Portico 5033",
+    "w": "Models the same Rupert Neve Designs 5033 five-band EQ."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "Neve 1081 EQ",
+    "w": "A Neve-designed multi-band console EQ for the same polished, musical moves."
+   }
+  ],
+  "based": "Rupert Neve Designs Portico 5033",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Solid-state, transformers",
+  "controls": "Low and high shelves, 3 variable-width bands",
+  "era": "2000s",
+  "how": "Active 5-band, variable width",
+  "howLabel": "EQ design",
+  "hw": "Portico II Channel",
+  "manual": "https://www.patreon.com/posts/48483719",
+  "manualType": "product",
+  "name": "FIVER",
+  "others": "Plugin Alliance Portico 5033",
+  "own": "Maag EQ2",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Flexible, polished 5-band"
+ },
+ "fluffy-bus": {
+  "alts": [
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Character multi-effect for similar soft, crunchy colour."
+   }
+  ],
+  "based": "Fluffy Drums effects",
+  "brand": "Dylan Kidd",
+  "category": "Instruments & Multi-FX",
+  "controls": "Tape, drive, reverb, EQ (your tags)",
+  "manual": "https://www.dylankidd.com/fluffy-drums",
+  "manualType": "product",
+  "name": "Fluffy Bus",
+  "others": "XLN RC-20",
+  "own": "LA-210, TimeMachine",
+  "sub": "Multi-FX",
+  "use": "The Fluffy Drums master chain"
+ },
+ "fluffy-drums": {
+  "alts": [
+   {
+    "m": "XLN Audio",
+    "n": "Addictive Drums 2",
+    "w": "Sampled drum kits including vintage, dead-sounding kits."
+   },
+   {
+    "m": "Toontrack",
+    "n": "Superior Drummer 3",
+    "w": "Deep sampled drum library with vintage kit options."
+   }
+  ],
+  "based": "Sampled kit",
+  "brand": "Dylan Kidd",
+  "category": "Instruments & Multi-FX",
+  "controls": "Mallet choices, close/room blend, boom, trash, EQ, cassette, smash and OTT",
+  "manual": "https://www.dylankidd.com/fluffy-drums",
+  "manualType": "product",
+  "name": "Fluffy Drums",
+  "others": "XLN Addictive Drums",
+  "own": "Fluffy Bus",
+  "sub": "Instruments",
+  "use": "Soft, dead, crunchy drums"
+ },
+ "frank": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Helios Type 69",
+    "w": "The Helios EQ that Frank borrows its filter and mid style from."
+   },
+   {
+    "m": "Slate Digital",
+    "n": "Virtual Mix Rack",
+    "w": "Mix Pultec-, API- and Neve-style EQ modules, like Frank's 'best of' blend."
+   }
+  ],
+  "based": "Helios filter, Pultec low boost and high cut, API 550 mids, Neve 1073 highs",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "era": "1950s-70s",
+  "how": "Hybrid; stepped bands from four classic EQs",
+  "howLabel": "EQ design",
+  "hw": "Helios 69, Pultec EQP-1A, API 550A",
+  "manual": "https://www.patreon.com/posts/f-bundle-83415951",
+  "manualType": "product",
+  "name": "Frank",
+  "others": "Kush Hammer",
+  "own": "FrankCS, BLENDEQ",
+  "sub": "Console / vintage character",
+  "use": "Creative 'best of' EQ"
+ },
+ "frankcs": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Scheps Omni Channel 2",
+    "w": "A modular all-in-one strip with swappable sections, for the same creative do-everything channel."
+   },
+   {
+    "m": "Softube",
+    "n": "Console 1 (software)",
+    "w": "Swap whole console strip models per track: the same 'pick a flavour, shape it all here' idea."
+   },
+   {
+    "m": "Slate Digital",
+    "n": "Virtual Mix Rack",
+    "w": "A rack of interchangeable EQ, compressor and saturation modules, like FrankCS's mix-and-match stages."
+   }
+  ],
+  "based": "Frank EQ plus Analog Obsession preamps and compressors",
+  "brand": "Analog Obsession",
+  "category": "Channel Strips",
+  "circuit": "Solid-state and tube preamp options",
+  "controls": "Preamp, compressor, EQ",
+  "how": "Switchable Analog Obsession compressors",
+  "howLabel": "Built-in dynamics",
+  "hw": "Helios 69, Pultec EQP-1A, API 550A, Neve 1073 (its parts)",
+  "manual": "https://www.patreon.com/posts/f-bundle-83415951",
+  "manualType": "product",
+  "name": "FrankCS",
+  "others": "Waves Scheps Omni Channel",
+  "own": "Frank",
+  "sub": "Channel strip",
+  "use": "Creative all-in-one strip"
+ },
+ "g395a": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Tube-Tech PE 1C",
+    "w": "Broad, gentle passive curves: a similar style of wide, musical moves, though not the same German broadcast circuit."
+   },
+   {
+    "m": "Softube",
+    "n": "Summit Audio EQF-100",
+    "w": "A broad, musical passive EQ for the same colourful 3-band style shaping."
+   }
+  ],
+  "based": "Telefunken W395",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Discrete Class A transistor",
+  "controls": "Selectable mid, fixed high and low",
+  "era": "Early 1970s",
+  "how": "Active, stepped; broad bells and shelves",
+  "howLabel": "EQ design",
+  "hw": "Siemens W295",
+  "manual": "https://www.patreon.com/posts/50059272",
+  "manualType": "product",
+  "name": "G395a",
+  "others": "Lindell TE-100",
+  "own": "NEQME",
+  "sub": "Console / vintage character",
+  "use": "Colorful broad 3-band"
+ },
+ "ghz-canopener-studio-3": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Nx",
+    "w": "Speaker-like headphone monitoring with head tracking."
+   },
+   {
+    "m": "dSONIQ",
+    "n": "Realphones",
+    "w": "Headphone correction and room simulation."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Metering & Mastering",
+  "hw": "SPL Phonitor (crossfeed)",
+  "manual": "https://goodhertz.com/canopener-studio/manual",
+  "manualType": "manual",
+  "name": "Ghz CanOpener Studio 3",
+  "others": "Waves Nx",
+  "own": "HEADPHONE LAB",
+  "sub": "Monitoring / headphones",
+  "use": "Speaker-like crossfeed on headphones"
+ },
+ "ghz-dc19-3": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "EchoBoy",
+    "w": "Many echo styles for odd delay effects."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Crystallizer",
+    "w": "Granular, reversed echoes for unusual delays."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Delay Reverb & Space",
+  "how": "Two delay lines (A and B) that run synced, free or anywhere between; single, dual or ping-pong; built-in spring reverb",
+  "howLabel": "Engine",
+  "manual": "https://goodhertz.com/dc19/manual",
+  "manualType": "manual",
+  "name": "Ghz DC19 3",
+  "others": "Soundtoys EchoBoy",
+  "sub": "Delay",
+  "use": "Odd delay effects"
+ },
+ "ghz-faraday-limiter-3": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-L 2",
+    "w": "A flexible limiter with several styles, from transparent to coloured."
+   },
+   {
+    "m": "Newfangled Audio",
+    "n": "Elevate",
+    "w": "A multiband limiter for the same loud, characterful limiting."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Dynamics Tools",
+  "how": "Peak limiting",
+  "howLabel": "Detection method",
+  "manual": "https://goodhertz.com/faraday-lim/manual",
+  "manualType": "manual",
+  "name": "Ghz Faraday Limiter 3",
+  "others": "FabFilter Pro-L 2",
+  "own": "RazorClip",
+  "sub": "Limiter / clipper",
+  "use": "Colored limiting"
+ },
+ "ghz-good-dither-3": {
+  "alts": [
+   {
+    "m": "iZotope",
+    "n": "MBIT+ dither (Ozone)",
+    "w": "High-quality dither with noise shaping for the same final step."
+   },
+   {
+    "m": "Avid / POW-r Consortium",
+    "n": "POW-r Dither",
+    "w": "Built into Pro Tools: the same dither job."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Metering & Mastering",
+  "manual": "https://goodhertz.com/good-dither/manual",
+  "manualType": "manual",
+  "name": "Ghz Good Dither 3",
+  "others": "iZotope Ozone dither, MBIT+",
+  "sub": "Metering / referencing",
+  "use": "Final dither when lowering bit depth"
+ },
+ "ghz-la-210-3-b1": {
+  "alts": [
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "An all-in-one grit and texture box for the same lo-fi character."
+   },
+   {
+    "m": "Aberrant DSP",
+    "n": "SketchCassette II",
+    "w": "Saturation, wobble and noise in one for similar quick character."
+   }
+  ],
+  "based": "Built from other Goodhertz plugins (Tupe, VCME, Wow Control)",
+  "brand": "Goodhertz",
+  "category": "Saturation & Tape",
+  "controls": "Input, comp, clip, tape, tone, output; reorderable stages",
+  "era": "2026",
+  "how": "Opto compression, clipper and cassette stages",
+  "howLabel": "Harmonic character",
+  "manual": "https://goodhertz.com/la-210/manual",
+  "manualType": "manual",
+  "name": "Ghz LA-210 3 B1",
+  "others": "XLN RC-20",
+  "own": "Tupe, VHS",
+  "sub": "Saturation / color",
+  "use": "All-in-one grit (free beta)"
+ },
+ "ghz-lohi-3": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "FilterFreak",
+    "w": "Resonant filters with LFO movement for the same moving filter sweeps."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Volcano 3",
+    "w": "Modulated filters for the same animated filtering."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Lo-Fi & Creative",
+  "how": "High and low filtering",
+  "howLabel": "Degradation method",
+  "hw": "Moog MF-101, Sherman Filterbank",
+  "manual": "https://goodhertz.com/lohi/manual",
+  "manualType": "manual",
+  "name": "Ghz Lohi 3",
+  "others": "Soundtoys FilterFreak",
+  "own": "bx_cleansweep Pro",
+  "sub": "Filter / weird",
+  "use": "Filtering with movement"
+ },
+ "ghz-lossy-3": {
+  "alts": [
+   {
+    "m": "Lese",
+    "n": "Codec",
+    "w": "Codec and low-bitrate artifacts for the same bad-connection sound."
+   }
+  ],
+  "based": "Lossy audio codecs",
+  "brand": "Goodhertz",
+  "category": "Lo-Fi & Creative",
+  "controls": "Loss amount, filtering",
+  "how": "Codec artifacts",
+  "howLabel": "Degradation method",
+  "manual": "https://goodhertz.com/lossy/manual",
+  "manualType": "manual",
+  "name": "Ghz Lossy 3",
+  "others": "Lese Codec",
+  "own": "AC-1",
+  "sub": "Lo-fi / sample rate",
+  "use": "Codec and bad-connection artifacts"
+ },
+ "ghz-loudness-3": {
+  "alts": [
+   {
+    "m": "Youlean",
+    "n": "Youlean Loudness Meter 2",
+    "w": "Free LUFS meter for the same loudness targets."
+   },
+   {
+    "m": "Nugen Audio",
+    "n": "VisLM",
+    "w": "Professional LUFS loudness metering for the same targets."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Metering & Mastering",
+  "hw": "TC Electronic Clarity M",
+  "manual": "https://goodhertz.com/loudness/manual",
+  "manualType": "manual",
+  "name": "Ghz Loudness 3",
+  "others": "Youlean Loudness Meter",
+  "own": "StreamLiner",
+  "sub": "Metering / referencing",
+  "use": "Loudness targets"
+ },
+ "ghz-megaverb-3": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Lexicon 224",
+    "w": "Classic early digital reverb for the same vintage, grainy character."
+   }
+  ],
+  "based": "Vintage digital reverb style",
+  "brand": "Goodhertz",
+  "category": "Delay Reverb & Space",
+  "how": "Algorithmic",
+  "howLabel": "Engine",
+  "manual": "https://goodhertz.com/megaverb/manual",
+  "manualType": "manual",
+  "name": "Ghz Megaverb 3",
+  "others": "Valhalla VintageVerb",
+  "own": "Supermassive",
+  "sub": "Reverb",
+  "use": "Lo-fi, huge reverb"
+ },
+ "ghz-midside-3": {
+  "alts": [
+   {
+    "m": "iZotope",
+    "n": "Ozone Imager",
+    "w": "Mid/side balance and multiband width, for the same stereo tone control."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "bx_control V2",
+    "w": "Free M/S monitoring and balance tools, for checking and adjusting mid and side."
+   },
+   {
+    "m": "Voxengo",
+    "n": "MSED",
+    "w": "Free mid/side encode, decode and gain, for the same M/S balance moves."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "EQ",
+  "how": "Mid/side balance and EQ",
+  "howLabel": "EQ design",
+  "manual": "https://goodhertz.com/midside/manual",
+  "manualType": "manual",
+  "name": "Ghz Midside 3",
+  "others": "iZotope Imager",
+  "own": "bx_digital V3",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "M/S balance and stereo EQ"
+ },
+ "ghz-midside-matrix-3": {
+  "alts": [
+   {
+    "m": "Voxengo",
+    "n": "MSED",
+    "w": "Free mid/side encode, decode and solo."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "bx_control V2",
+    "w": "Free M/S solo and monitoring tool."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Metering & Mastering",
+  "controls": "M/S encode and decode",
+  "manual": "https://goodhertz.com/midside-matrix/manual",
+  "manualType": "manual",
+  "name": "Ghz Midside Matrix 3",
+  "others": "free M/S tools",
+  "own": "bx_digital V3",
+  "sub": "Monitoring / headphones",
+  "use": "Soloing mid or side"
+ },
+ "ghz-panpot-3": {
+  "alts": [
+   {
+    "m": "dearVR",
+    "n": "dearVR Pro",
+    "w": "Natural-sounding positioning."
+   },
+   {
+    "m": "Cableguys",
+    "n": "PanShaper 3",
+    "w": "Panning control including rhythmic motion."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Modulation Pitch & Stereo",
+  "how": "Level, delay and spectral panning",
+  "howLabel": "Modulation method",
+  "manual": "https://goodhertz.com/panpot/manual",
+  "manualType": "manual",
+  "name": "Ghz Panpot 3",
+  "others": "dearVR",
+  "own": "bx_panEQ",
+  "sub": "Stereo / panning / sub",
+  "use": "Natural-sounding panning"
+ },
+ "ghz-tiltshift-3": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Tonelux Tilt",
+    "w": "A tilt EQ that pivots around a centre frequency, the same tonal-balance move."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Dangerous BAX EQ Master",
+    "w": "Broad Baxandall shelves for the same gentle mastering balance."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "EQ",
+  "how": "Tilt",
+  "howLabel": "EQ design",
+  "hw": "Tonelux Tilt",
+  "manual": "https://goodhertz.com/tiltshift/manual",
+  "manualType": "manual",
+  "name": "Ghz Tiltshift 3",
+  "others": "Softube Tonelux Tilt",
+  "own": "TILTA",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Tonal balance in mastering"
+ },
+ "ghz-tone-control-3": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "Dangerous BAX EQ Master",
+    "w": "Baxandall bass and treble curves, the same hi-fi style shaping."
+   },
+   {
+    "m": "Softube",
+    "n": "Tonelux Tilt",
+    "w": "A simple tilt for the same broad tone moves."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "EQ",
+  "controls": "Bass, mid, treble style controls",
+  "how": "Hi-fi tone controls",
+  "howLabel": "EQ design",
+  "hw": "Dangerous Music BAX EQ, hi-fi amplifier tone stacks",
+  "manual": "https://goodhertz.com/tone-ctrl/manual",
+  "manualType": "manual",
+  "name": "Ghz Tone Control 3",
+  "others": "Baxandall EQs",
+  "own": "MasterTone",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Hi-fi style tone shaping"
+ },
+ "ghz-trem-control-3": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Tremolator",
+    "w": "Tremolo and auto-pan with rhythm control."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Modulation Pitch & Stereo",
+  "controls": " Rate, depth, shape",
+  "how": "Volume and pan",
+  "howLabel": "Modulation method",
+  "hw": "Fender amp tremolo, Boss TR-2",
+  "manual": "https://goodhertz.com/trem-ctrl/manual",
+  "manualType": "manual",
+  "name": "Ghz Trem Control 3",
+  "others": "Soundtoys Tremolator",
+  "own": "PanMan",
+  "sub": "Modulation / pitch",
+  "use": "Tremolo and auto-pan"
+ },
+ "ghz-tupe-3": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "Warm drive on any source, from subtle to strong."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Black Box HG-2",
+    "w": "Tube saturation for the same warmth."
+   }
+  ],
+  "brand": "Goodhertz",
+  "category": "Saturation & Tape",
+  "circuit": "Tube and tape models",
+  "controls": "Drive, opto compression, tone",
+  "how": "Tube and tape harmonics plus opto compression",
+  "howLabel": "Harmonic character",
+  "manual": "https://goodhertz.com/tupe/manual",
+  "manualType": "manual",
+  "name": "Ghz Tupe 3",
+  "others": "Soundtoys Decapitator",
+  "own": "LA-210",
+  "sub": "Saturation / color",
+  "use": "Warmth on any source"
+ },
+ "ghz-vcme-3": {
+  "alts": [
+   {
+    "m": "iZotope",
+    "n": "Ozone Dynamics",
+    "w": "Mastering compression with multiband options for the same final-stage glue."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3",
+    "w": "A clean compressor with lookahead and M/S for the same mastering duty."
+   }
+  ],
+  "based": "Vulf Compressor Mastering Edition",
+  "brand": "Goodhertz",
+  "category": "Compressors",
+  "controls": "Soft clip and limiter sections",
+  "howLabel": "Attack / release character",
+  "hw": "Boss SP-303",
+  "manual": "https://goodhertz.com/vcme/manual",
+  "manualType": "manual",
+  "name": "Ghz VCME 3",
+  "others": "iZotope Ozone dynamics",
+  "own": "Vulf Compressor",
+  "sub": "Multi-mode / modern",
+  "use": "Mastering version of Vulf Compressor"
+ },
+ "ghz-vcme-soft-clip-3": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Clipper",
+    "w": "A soft/hard clipper for the same loudness without pumping."
+   },
+   {
+    "m": "Kazrog",
+    "n": "KClip 3",
+    "w": "A clipper with several soft-to-hard curves for the same loudness job."
+   },
+   {
+    "m": "SIR Audio Tools",
+    "n": "StandardCLIP",
+    "w": "A popular clipper with soft modes and oversampling."
+   }
+  ],
+  "based": "Clipper section of VCME",
+  "brand": "Goodhertz",
+  "category": "Dynamics Tools",
+  "how": "Instant soft clipping",
+  "howLabel": "Detection method",
+  "hw": "Lavry Gold converters (pushed into clipping)",
+  "manual": "https://goodhertz.com/vcme-soft-clip/manual",
+  "manualType": "manual",
+  "name": "Ghz VCME Soft Clip 3",
+  "others": "Softube Clipper",
+  "own": "RazorClip",
+  "sub": "Limiter / clipper",
+  "use": "Soft clipping for loudness"
+ },
+ "ghz-vulf-compressor-3": {
+  "alts": [
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Lo-fi colour and dynamics for the same pumping, sampled feel."
+   },
+   {
+    "m": "Aberrant DSP",
+    "n": "SketchCassette II",
+    "w": "Cassette-style tone and squash for the same lo-fi pump."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Devil-Loc Deluxe",
+    "w": "An extreme compressor for the same breathing, pumped sound."
+   }
+  ],
+  "based": "Boss SP-303 vinyl sim compressor",
+  "brand": "Goodhertz",
+  "category": "Compressors",
+  "circuit": "Digital sampler model",
+  "controls": "Wow and flutter",
+  "era": "Early 2000s",
+  "how": "Heavy, fixed pumping",
+  "howLabel": "Attack / release character",
+  "hw": "Roland SP-404",
+  "manual": "https://goodhertz.com/vulf-comp/manual",
+  "manualType": "manual",
+  "name": "Ghz Vulf Compressor 3",
+  "others": "XLN RC-20, SketchCassette II",
+  "own": "VCME",
+  "sub": "Multi-mode / modern",
+  "use": "Pumping lo-fi drums and keys"
+ },
+ "ghz-wow-control-3": {
+  "alts": [
+   {
+    "m": "Aberrant DSP",
+    "n": "SketchCassette II",
+    "w": "Cassette wow and flutter for the same transport movement."
+   },
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Wobble module for the same wow and flutter."
+   }
+  ],
+  "based": "Tape / cassette transport",
+  "brand": "Goodhertz",
+  "category": "Lo-Fi & Creative",
+  "controls": "Wow, flutter and speed amounts",
+  "how": "Wow and flutter",
+  "howLabel": "Degradation method",
+  "hw": "Cassette decks, Tascam 424",
+  "manual": "https://goodhertz.com/wow-ctrl/manual",
+  "manualType": "manual",
+  "name": "Ghz Wow Control 3",
+  "others": "SketchCassette II",
+  "own": "VHS",
+  "sub": "Lo-fi / sample rate",
+  "use": "Wow, flutter, cassette movement"
+ },
+ "harqules": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Harrison 32C EQ",
+    "w": "Models the same Harrison 32C console EQ."
+   }
+  ],
+  "based": "Harrison 32C console EQ",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "IC op-amp solid-state",
+  "era": "Mid-1970s",
+  "how": "Active, sweepable",
+  "howLabel": "EQ design",
+  "hw": "Harrison 32Classic 500 EQ",
+  "manual": "https://www.patreon.com/posts/34306427",
+  "manualType": "product",
+  "name": "Harqules",
+  "others": "UAD Harrison 32C",
+  "own": "SSQ, TREQ",
+  "sub": "Console / vintage character",
+  "use": "Smooth color, silky highs"
+ },
+ "headphone-lab": {
+  "alts": [
+   {
+    "m": "Sonarworks",
+    "n": "SoundID Reference",
+    "w": "Headphone calibration for flatter, more trustworthy mixing on headphones."
+   },
+   {
+    "m": "dSONIQ",
+    "n": "Realphones",
+    "w": "Headphone correction with room simulation."
+   }
+  ],
+  "brand": "beyerdynamic",
+  "category": "Metering & Mastering",
+  "manual": "https://support.beyerdynamic.com/hc/en-us/sections/25074985534748-HEADPHONE-LAB-Manual",
+  "manualType": "manual",
+  "name": "HEADPHONE LAB",
+  "others": "Sonarworks SoundID",
+  "own": "CanOpener, HEARS",
+  "sub": "Monitoring / headphones",
+  "use": "Headphone mixing"
+ },
+ "hears-perfection": {
+  "alts": [
+   {
+    "m": "Sonarworks",
+    "n": "SoundID Reference",
+    "w": "Headphone correction for the same monitoring job."
+   },
+   {
+    "m": "Waves",
+    "n": "Nx",
+    "w": "Speaker-like headphone monitoring."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "Metering & Mastering",
+  "hw": "SPL Phonitor",
+  "manual": "https://files.plugin-alliance.com/products/hears_perfection/hears_perfection_manual.pdf",
+  "manualType": "manual",
+  "name": "HEARS Perfection",
+  "others": "Sonarworks SoundID",
+  "own": "CanOpener",
+  "sub": "Monitoring / headphones",
+  "use": "Headphone monitoring"
+ },
+ "hlqse": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Helios Type 69",
+    "w": "Models the same Helios Type 69 console EQ."
+   }
+  ],
+  "based": "Helios Type 69",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Discrete transistor, inductor",
+  "controls": "Boost and cut a band at once",
+  "era": "Late 1960s",
+  "how": "Active inductor bands, stepped",
+  "howLabel": "EQ design",
+  "hw": "Helios Type 69 reissues",
+  "manual": "https://www.patreon.com/posts/34292290",
+  "manualType": "product",
+  "name": "HLQSE",
+  "others": "UAD Helios 69",
+  "own": "Frank",
+  "sub": "Console / vintage character",
+  "use": "Punchy British rock tone"
+ },
+ "indeq": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Tube-Tech PE 1C",
+    "w": "Similar passive inductor-style curves, with a little tube character."
+   },
+   {
+    "m": "Waves",
+    "n": "PuigTec EQP-1A",
+    "w": "Pultec-style passive inductor curves; turn the drive down for a cleaner result like INDEQ."
+   }
+  ],
+  "based": "Inductor EQ (no specific unit)",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Inductor-based, deliberately linear",
+  "how": "Inductor curves without distortion",
+  "howLabel": "EQ design",
+  "hw": "Inductor EQs such as Pultec MEQ-5, API 560",
+  "manual": "https://www.patreon.com/posts/135944425",
+  "manualType": "product",
+  "name": "INDEQ",
+  "others": "Kush Clariphonic",
+  "own": "MasterTone, ZL Equalizer 2",
+  "sub": "Console / vintage character",
+  "use": "Clean inductor curves with no distortion"
+ },
+ "inspiratalite": {
+  "alts": [
+   {
+    "m": "Audio Ease",
+    "n": "Altiverb",
+    "w": "Realistic captured spaces for the same natural positioning."
+   }
+  ],
+  "brand": "Inspired Acoustics",
+  "category": "Delay Reverb & Space",
+  "controls": "Listener and source positions",
+  "how": "Immersive convolution",
+  "howLabel": "Engine",
+  "manual": "https://inspiredacoustics.com/en/helpcenter/question/introduction",
+  "manualType": "manual",
+  "name": "InspirataLite",
+  "others": "Audio Ease Altiverb",
+  "own": "Convology XT",
+  "sub": "Reverb",
+  "use": "Realistic spaces and positioning"
+ },
+ "ivgi2": {
+  "alts": [
+   {
+    "m": "Slate Digital",
+    "n": "Virtual Console Collection",
+    "w": "Console emulation for the same subtle console saturation."
+   },
+   {
+    "m": "Softube",
+    "n": "Console 1 / British Class A",
+    "w": "Console saturation for the same glue on many tracks."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "For when you want more drive than IVGI2's subtle setting."
+   }
+  ],
+  "brand": "Klanghelm",
+  "category": "Saturation & Tape",
+  "controls": "Drive, asymmetry, response, crosstalk",
+  "how": "Asymmetry control sets the even/odd balance",
+  "howLabel": "Harmonic character",
+  "hw": "Driving an analog console (Neve, SSL)",
+  "manual": "https://klanghelm.com/docs/IVGI2-manual.pdf",
+  "manualType": "manual",
+  "name": "IVGI2",
+  "others": "Soundtoys Decapitator",
+  "own": "Ghz Tupe 3",
+  "sub": "Saturation / color",
+  "use": "Subtle console-style saturation"
+ },
+ "juno-60-chorus": {
+  "alts": [
+   {
+    "m": "TAL Software",
+    "n": "TAL-Chorus-LX",
+    "w": "Free Juno-60 chorus emulation, the same wide synth chorus."
+   }
+  ],
+  "based": "Roland Juno-60 chorus",
+  "brand": "Roland",
+  "category": "Modulation Pitch & Stereo",
+  "circuit": "Bucket-brigade (MN3009-type)",
+  "controls": "Chorus I, II, both",
+  "era": "1982",
+  "how": "Delay modulation, two fixed modes",
+  "howLabel": "Modulation method",
+  "hw": "Boss CE-1, TC Electronic June-60",
+  "manual": "https://www.roland.com/global/support/by_product/rc_juno-60_chorus/owners_manuals/147e07e1-8d0f-4aed-9569-9c1c9cec785d/",
+  "manualType": "manual",
+  "name": "JUNO-60 CHORUS",
+  "others": "TAL-Chorus-LX",
+  "own": "Magic Switch",
+  "sub": "Modulation / pitch",
+  "use": "Wide synth-style chorus"
+ },
+ "kabin": {
+  "alts": [
+   {
+    "m": "Two Notes",
+    "n": "Genome",
+    "w": "Cabinet and IR-based cab simulation for the same speaker tone."
+   },
+   {
+    "m": "Ignite Amps",
+    "n": "NadIR",
+    "w": "A free impulse-response cab loader for the same job."
+   }
+  ],
+  "based": "Speaker cabinets",
+  "brand": "Analog Obsession",
+  "category": "Guitar & Amp",
+  "hw": "Marshall 1960 4x12, Two Notes Torpedo",
+  "name": "KABIN",
+  "others": "Two Notes Genome",
+  "own": "TONE3000",
+  "sub": "Amp / pedal / cab",
+  "use": "Cabinet tone"
+ },
+ "kolin": {
+  "alts": [
+   {
+    "m": "Pulsar Audio",
+    "n": "Pulsar Mu",
+    "w": "A vari-mu tube compressor for the same thick, slow vintage limiting."
+   },
+   {
+    "m": "Waves",
+    "n": "PuigChild 670",
+    "w": "Fairchild-style vari-mu for the same huge, slow vintage limiting."
+   }
+  ],
+  "based": "Collins 26U",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Variable-mu tube",
+  "era": "1950s",
+  "how": "Adjustable attack and release (added to the original)",
+  "howLabel": "Attack / release character",
+  "hw": "Retro Instruments Sta-Level",
+  "manual": "https://www.patreon.com/posts/49184069",
+  "manualType": "product",
+  "name": "Kolin",
+  "others": "UAD / Pulsar vari-mu",
+  "own": "OSS",
+  "sub": "Vari-mu / tube",
+  "use": "Huge vintage limiting"
+ },
+ "kontakt-8": {
+  "alts": [
+   {
+    "m": "Steinberg",
+    "n": "HALion 7",
+    "w": "A full sampler host for the same library and instrument work."
+   },
+   {
+    "m": "Decent Samples",
+    "n": "Decent Sampler",
+    "w": "A free, lighter sampler host for its own libraries."
+   }
+  ],
+  "brand": "Native Instruments",
+  "category": "Instruments & Multi-FX",
+  "manual": "https://docs.native-instruments.com/online-guides/kontakt-manual/en/index-en.html",
+  "manualType": "manual",
+  "name": "Kontakt 8",
+  "others": "Steinberg HALion",
+  "sub": "Instruments",
+  "use": "Sampler host"
+ },
+ "laea": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-3A",
+    "w": "Models the LA-3A for the same faster, punchier opto."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "LA-3A",
+    "w": "UA's LA-3A model, the same unit LAEA is based on."
+   }
+  ],
+  "based": "UREI LA-3A",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Solid-state, T4 opto cell",
+  "era": "c.1969",
+  "how": "Faster opto; program-dependent release",
+  "howLabel": "Attack / release character",
+  "hw": "UREI LA-3A, UREI LA-4",
+  "manual": "https://www.patreon.com/posts/153437904",
+  "manualType": "product",
+  "name": "LAEA",
+  "others": "Waves CLA-3A",
+  "own": "LALA",
+  "sub": "Optical",
+  "use": "Faster, punchier opto: guitars, vocals"
+ },
+ "lala": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-2A",
+    "w": "Models the LA-2A for the same smooth vocal and bass levelling."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3 (Opto style)",
+    "w": "A clean opto-style compression mode for similar smooth levelling."
+   }
+  ],
+  "based": "Teletronix LA-2A",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Tube amp, T4 opto cell",
+  "era": "1960s",
+  "how": "About 10 ms attack; program-dependent two-stage release",
+  "howLabel": "Attack / release character",
+  "hw": "Warm Audio WA-2A, Tube-Tech CL 1B",
+  "manual": "https://www.patreon.com/posts/lala-36128829",
+  "manualType": "product",
+  "name": "LALA",
+  "others": "Waves CLA-2A",
+  "own": "UADx LA-2A set",
+  "sub": "Optical",
+  "use": "Smooth vocal and bass leveling"
+ },
+ "lindell-902-de-esser": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "DeEsser",
+    "w": "A simple classic de-esser for the same vocal sibilance control."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-DS",
+    "w": "A transparent de-esser for the same job with more control."
+   }
+  ],
+  "based": "dbx 902",
+  "brand": "Plugin Alliance",
+  "category": "Dynamics Tools",
+  "controls": "Frequency and range",
+  "era": "1980s",
+  "how": "Sibilance-band detection, VCA",
+  "howLabel": "Detection method",
+  "hw": "SPL De-Esser",
+  "manual": "https://files.plugin-alliance.com/products/lindell_902_de-esser/lindell_902_de-esser_manual.pdf",
+  "manualType": "manual",
+  "name": "Lindell 902 De-esser",
+  "others": "Waves DeEsser",
+  "own": "LOADES",
+  "sub": "Gate / de-esser / resonance / riding",
+  "use": "Classic vocal de-essing"
+ },
+ "lindell-mbc": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-MB",
+    "w": "A flexible multiband compressor for the same bus and master control."
+   },
+   {
+    "m": "Waves",
+    "n": "C4 / C6 Multiband",
+    "w": "Classic multiband compressors for the same job."
+   }
+  ],
+  "based": "Lindell Audio",
+  "brand": "Plugin Alliance",
+  "category": "Dynamics Tools",
+  "controls": "M/S",
+  "how": "Multiband, per-band thresholds",
+  "howLabel": "Detection method",
+  "hw": "Tube-Tech SMC 2B",
+  "manual": "https://files.plugin-alliance.com/products/lindell_mbc/lindell_mbc_manual.pdf",
+  "manualType": "manual",
+  "name": "Lindell MBC",
+  "others": "FabFilter Pro-MB",
+  "own": "TDR Nova",
+  "sub": "Multiband",
+  "use": "Multiband bus and master"
+ },
+ "loades": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-DS",
+    "w": "A smooth, transparent de-esser."
+   },
+   {
+    "m": "Waves",
+    "n": "DeEsser",
+    "w": "A simple, classic de-esser."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Dynamics Tools",
+  "controls": "Smooth and powerful",
+  "how": "Sibilance-band detection",
+  "howLabel": "Detection method",
+  "hw": "dbx 902, SPL De-Esser",
+  "manual": "https://www.patreon.com/posts/62370686",
+  "manualType": "product",
+  "name": "LOADES",
+  "others": "FabFilter Pro-DS",
+  "own": "SPL De-Esser, Lindell 902",
+  "sub": "Gate / de-esser / resonance / riding",
+  "use": "Smooth de-essing"
+ },
+ "lovend": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "RBass",
+    "w": "Psychoacoustic bass harmonics so low end reads on small speakers."
+   },
+   {
+    "m": "Waves",
+    "n": "MaxxBass",
+    "w": "Harmonic bass enhancement for the same small-speaker translation."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "how": "Generated bass harmonics",
+  "howLabel": "Harmonic character",
+  "hw": "Aphex Big Bottom",
+  "manual": "https://www.patreon.com/posts/34669483",
+  "manualType": "product",
+  "name": "LOVEND",
+  "others": "Waves RBass",
+  "own": "bx_subsynth",
+  "sub": "Saturation / color",
+  "use": "Harmonic bass enhancement"
+ },
+ "maag-eq2": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "Maag EQ4",
+    "w": "The bigger sibling with the same Air Band and more bands."
+   },
+   {
+    "m": "Slate Digital",
+    "n": "Fresh Air",
+    "w": "A free high-frequency exciter/shelf for the same quick 'air' lift."
+   },
+   {
+    "m": "Kush Audio",
+    "n": "Clariphonic",
+    "w": "A parallel high-shelf EQ built for the same airy presence."
+   }
+  ],
+  "based": "Maag Audio EQ2",
+  "brand": "Plugin Alliance",
+  "category": "EQ",
+  "controls": "2 bands including Air Band",
+  "era": "2010s",
+  "how": "Active, stepped; very high Air shelf",
+  "howLabel": "EQ design",
+  "hw": "Maag EQ2 (500 series), Maag EQ4",
+  "manual": "https://files.plugin-alliance.com/products/maag_eq2/maag_eq2_manual.pdf",
+  "manualType": "manual",
+  "name": "Maag EQ2",
+  "others": "Maag EQ4, Slate Fresh Air",
+  "own": "Bettermaker Bus Compressor, CITE",
+  "sub": "Console / vintage character",
+  "use": "Air and presence on vocals, bus"
+ },
+ "magic-switch": {
+  "alts": [
+   {
+    "m": "TAL Software",
+    "n": "TAL-Chorus-LX",
+    "w": "Free Juno-60 chorus emulation for the same one-button width."
+   }
+  ],
+  "based": "Inspired by Juno chorus",
+  "brand": "BABY Audio",
+  "category": "Modulation Pitch & Stereo",
+  "controls": "One switch",
+  "how": "Delay modulation (chorus)",
+  "howLabel": "Modulation method",
+  "hw": "Roland Juno-60 chorus, TC Electronic June-60",
+  "manual": "https://babyaud.io/freebies",
+  "manualType": "product",
+  "name": "Magic Switch",
+  "others": "TAL-Chorus-LX",
+  "own": "JUNO-60 CHORUS",
+  "sub": "Modulation / pitch",
+  "use": "One-button chorus"
+ },
+ "manley-ecliptic": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Manley Massive Passive",
+    "w": "Manley's other mastering EQ: broad, musical passive curves."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "Clean mid/side bands for the same M/S mastering moves."
+   }
+  ],
+  "based": "Original Manley M/S design, not a model of an existing unit",
+  "brand": "Plugin Alliance",
+  "category": "EQ",
+  "circuit": "Analog transformer, filter and EQ models",
+  "controls": "One set of mid/side tone-shaping controls",
+  "era": "2026",
+  "how": "Parallel mid/side tone shaping",
+  "howLabel": "EQ design",
+  "hw": "Manley Massive Passive",
+  "manual": "https://files.plugin-alliance.com/products/manley_ecliptic/manley_ecliptic_manual.pdf",
+  "manualType": "manual",
+  "name": "Manley ecliptic",
+  "others": "UAD Manley Massive Passive",
+  "own": "bx_digital V3",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Mid/side mastering EQ"
+ },
+ "mastertone": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "Dangerous BAX EQ Master",
+    "w": "The same Baxandall-style bass and treble balance for bus and master."
+   },
+   {
+    "m": "Softube",
+    "n": "Tonelux Tilt",
+    "w": "A simple tilt for the same broad balance."
+   }
+  ],
+  "based": "Active Baxandall design",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Transformer-balanced, active",
+  "controls": "2 bands (low, high), input and output",
+  "how": "Active Baxandall shelves",
+  "howLabel": "EQ design",
+  "hw": "Dangerous Music BAX EQ",
+  "manual": "https://www.patreon.com/analogobsession/posts/mastertone-174915694",
+  "manualType": "product",
+  "name": "MasterTone",
+  "others": "Plugin Alliance Dangerous BAX",
+  "own": "BXQ, MAXBAX",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Bass and treble balance on bus or master"
+ },
+ "maxbax": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "Dangerous BAX EQ Master",
+    "w": "The same wide Baxandall tilt used in mastering."
+   },
+   {
+    "m": "Softube",
+    "n": "Tonelux Tilt",
+    "w": "A one-knob version of the same gentle tilt."
+   }
+  ],
+  "based": "Passive Baxandall; one list cites RJR Baxandall Mastering EQ",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Fully passive",
+  "controls": "Extra mid band",
+  "how": "Passive Baxandall shelves plus mid band",
+  "howLabel": "EQ design",
+  "hw": "Dangerous Music BAX EQ",
+  "manual": "https://www.patreon.com/posts/maxbax-64791433",
+  "manualType": "product",
+  "name": "MAXBAX",
+  "others": "Plugin Alliance Dangerous BAX",
+  "own": "BXQ",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Gentle mastering tilt of lows and highs"
+ },
+ "melodyne": {
+  "alts": [
+   {
+    "m": "Antares",
+    "n": "Auto-Tune Pro",
+    "w": "Pitch correction with a graph mode for detailed editing."
+   },
+   {
+    "m": "Waves",
+    "n": "Waves Tune",
+    "w": "Note-based pitch and timing editing similar to Melodyne's approach."
+   }
+  ],
+  "brand": "Celemony",
+  "category": "Repair & Vocal",
+  "controls": "Note-level editing",
+  "manual": "https://helpcenter.celemony.com/M5/pdf/melodyneStudio5/en?env=live",
+  "manualType": "manual",
+  "name": "Melodyne",
+  "others": "Antares Auto-Tune",
+  "sub": "Tuning / leveling",
+  "use": "Pitch and timing correction"
+ },
+ "melodyne-ara": {
+  "alts": [
+   {
+    "m": "Antares",
+    "n": "Auto-Tune Pro (ARA)",
+    "w": "ARA-integrated graph editing inside the DAW timeline."
+   },
+   {
+    "m": "Waves",
+    "n": "Waves Tune",
+    "w": "Note-based pitch editing for the same corrections."
+   }
+  ],
+  "brand": "Celemony",
+  "category": "Repair & Vocal",
+  "controls": "ARA integration",
+  "manual": "https://helpcenter.celemony.com/M5/doc/melodyneStudio5/en/M5tour_WorkingWithARA",
+  "manualType": "manual",
+  "name": "Melodyne (ARA)",
+  "others": "Auto-Tune Graph",
+  "sub": "Tuning / leveling",
+  "use": "Same, inside the DAW timeline"
+ },
+ "merica": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "API 550",
+    "w": "Models the same API 550 proportional-Q EQ."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "API 550A",
+    "w": "Another 550A model, for the same punchy, focused boosts."
+   }
+  ],
+  "based": "API 550A",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Discrete op-amp (2520)",
+  "controls": "Stepped frequencies",
+  "era": "Late 1960s",
+  "how": "Active, stepped, proportional Q",
+  "howLabel": "EQ design",
+  "hw": "API 550b",
+  "manual": "https://www.patreon.com/posts/american-bundle-55358141",
+  "manualType": "product",
+  "name": "MERICA",
+  "others": "Waves API 550",
+  "own": "API Vision",
+  "sub": "Console / vintage character",
+  "use": "Punchy, focused boosts on drums and guitars"
+ },
+ "midboss": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Aphex Vintage Aural Exciter",
+    "w": "Harmonic excitement for the same mid presence and clarity."
+   },
+   {
+    "m": "Wavesfactory",
+    "n": "Spectre",
+    "w": "Frequency-targeted saturation for focused mid presence."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "controls": "6 types (Edgy, Crunchy, Breaky, Silky, Bassy, Dusty), drive, mix, +/-15 dB out",
+  "how": "Mid-focused drive in six flavours",
+  "howLabel": "Harmonic character",
+  "manual": "https://www.patreon.com/posts/141665938",
+  "manualType": "product",
+  "name": "MidBoss",
+  "others": "Waves Aphex Vintage Aural Exciter",
+  "own": "Saturn 2",
+  "sub": "Saturation / color",
+  "use": "Mid presence"
+ },
+ "moma": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Kramer HLS",
+    "w": "Console-style tone and saturation for the same 'mojo' on bus or master."
+   },
+   {
+    "m": "Slate Digital",
+    "n": "Virtual Console Collection",
+    "w": "Console colour for the same subtle bus glue."
+   }
+  ],
+  "based": "Mojo Maestro (community claim); the maker describes a machine-learning saturation model",
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "controls": "5 modes, amount, mix",
+  "how": "Saturation with gentle compression",
+  "howLabel": "Harmonic character",
+  "manual": "https://www.patreon.com/posts/100041804",
+  "manualType": "product",
+  "name": "MoMa",
+  "others": "Waves Kramer HLS",
+  "own": "IVGI2",
+  "sub": "Saturation / color",
+  "use": "'Mojo' on bus or master"
+ },
+ "mpreq": {
+  "alts": [
+   {
+    "m": "Arturia",
+    "n": "Pre V76",
+    "w": "Vintage tube preamp colour for the same warmth."
+   },
+   {
+    "m": "Kazrog",
+    "n": "True Iron",
+    "w": "Tube and transformer colour for the same vintage preamp warmth."
+   }
+  ],
+  "based": "Mic preamp and EQ; community says UA 610 (unconfirmed)",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Tube (if 610)",
+  "era": "1960s",
+  "how": "Tube preamp with passive program EQ",
+  "howLabel": "EQ design",
+  "hw": "UA 2-610, Telefunken V76",
+  "manual": "https://www.patreon.com/posts/mpreq-34293647",
+  "manualType": "product",
+  "name": "MPReq",
+  "others": "UAD V76",
+  "own": "610-A, TuPRE",
+  "sub": "Console / vintage character",
+  "use": "Vintage preamp plus program EQ"
+ },
+ "muchild": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PuigChild 660",
+    "w": "Models the Fairchild 660 for the same glue and weight."
+   },
+   {
+    "m": "Pulsar Audio",
+    "n": "Pulsar Mu",
+    "w": "A modern vari-mu for the same Fairchild-style glue and weight."
+   }
+  ],
+  "based": "Fairchild 660",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Variable-mu tube",
+  "era": "Late 1950s",
+  "how": "Six time-constant settings (attack and release together)",
+  "howLabel": "Attack / release character",
+  "hw": "Manley Variable Mu, Gyraf Gyratec X",
+  "manual": "https://www.patreon.com/posts/157419821",
+  "manualType": "product",
+  "name": "MuChild",
+  "others": "Waves PuigChild",
+  "own": "UADx 660 / 670",
+  "sub": "Vari-mu / tube",
+  "use": "Glue and weight on bus, vocals"
+ },
+ "mvmeter2": {
+  "alts": [
+   {
+    "m": "Klanghelm",
+    "n": "VUMT Deluxe",
+    "w": "VU metering for the same gain staging."
+   }
+  ],
+  "brand": "TBProAudio",
+  "category": "Metering & Mastering",
+  "controls": "VU and level meter modes",
+  "hw": "Analog VU meters, Dorrough 40-A",
+  "manual": "https://www.tbproaudio.de/assets/content/manuals/mvMeter2%20manual.pdf",
+  "manualType": "manual",
+  "name": "mvMeter2",
+  "others": "Klanghelm VUMT",
+  "own": "Ghz Loudness 3",
+  "sub": "Metering / referencing",
+  "use": "Gain staging with VU"
+ },
+ "mythpre": {
+  "alts": [
+   {
+    "m": "Arturia",
+    "n": "Pre V76",
+    "w": "Thick tube preamp drive, for the same weight on low sources."
+   },
+   {
+    "m": "Kazrog",
+    "n": "True Iron",
+    "w": "Transformer and tube colour for low-end thickness without obvious distortion."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Radiator",
+    "w": "Tube mixer warmth for added body on bass, kick and DI."
+   }
+  ],
+  "based": "Custom tube mic preamp",
+  "brand": "Analog Obsession",
+  "category": "Preamps",
+  "circuit": "Tube",
+  "controls": "Boost, Output, Mic/Line/DI/Tone Shaper modes, HPF/LPF, -20 dB pad, phase, 4x oversampling",
+  "hw": "UA SOLO 610, Manley VoxBox, Tube-Tech MP 1A",
+  "manual": "https://www.patreon.com/posts/126118073",
+  "manualType": "product",
+  "name": "MythPre",
+  "others": "UAD 610, Softube tube preamps",
+  "own": "TUBA, THEDI",
+  "sub": "Preamp",
+  "use": "Low-end weight on bass, kick, DI"
+ },
+ "neqme": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Weiss EQ1",
+    "w": "A precise mastering parametric for the same careful mastering moves."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "Manley Massive Passive",
+    "w": "A mastering EQ with broad, musical curves."
+   }
+  ],
+  "based": "Neumann W492 (listed as N492ME)",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "controls": "4 bands plus high-pass",
+  "era": "1970s",
+  "how": "Active, stepped mastering bands",
+  "howLabel": "EQ design",
+  "manual": "https://www.patreon.com/posts/n492me-34323127",
+  "manualType": "product",
+  "name": "NEQME",
+  "others": "UAD / Lindell mastering EQs",
+  "own": "G395a",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Mastering 4-band"
+ },
+ "oaq": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Weiss EQ1",
+    "w": "A clean, precise mastering parametric for the same job."
+   },
+   {
+    "m": "Sonnox",
+    "n": "Oxford EQ",
+    "w": "A clean, accurate parametric used in mastering."
+   }
+  ],
+  "based": "Charter Oak PEQ-1 (an older comment says 'Motown')",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "era": "2000s",
+  "how": "Mastering parametric; dual mono, stereo, M/S",
+  "howLabel": "EQ design",
+  "hw": "Manley Massive Passive",
+  "manual": "https://www.patreon.com/posts/oaq-69993062",
+  "manualType": "product",
+  "name": "OAQ",
+  "others": "Sonnox Oxford EQ",
+  "own": "bx_digital V3",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Mastering EQ"
+ },
+ "oss": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "175B & 176 Tube Compressor Collection",
+    "w": "Models the same UA 176 tube compressor."
+   },
+   {
+    "m": "Pulsar Audio",
+    "n": "Pulsar Mu",
+    "w": "A vari-mu tube compressor with a sidechain high-pass for the same low-end control."
+   }
+  ],
+  "based": "Universal Audio 176",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Variable-mu tube",
+  "era": "1960s",
+  "how": "Soft knee; improved sidechain",
+  "howLabel": "Attack / release character",
+  "hw": "UA 176, Retro Instruments 176",
+  "manual": "https://www.patreon.com/posts/oss-34292591",
+  "manualType": "product",
+  "name": "OSS",
+  "others": "UAD 175B/176",
+  "own": "Kolin",
+  "sub": "Vari-mu / tube",
+  "use": "Tube compression with better low-end control"
+ },
+ "panman": {
+  "alts": [
+   {
+    "m": "Cableguys",
+    "n": "PanShaper 3",
+    "w": "Drawn panning curves for the same rhythmic auto-pan."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Tremolator",
+    "w": "Tremolo and auto-pan with groove control."
+   }
+  ],
+  "brand": "Soundtoys",
+  "category": "Modulation Pitch & Stereo",
+  "controls": "Pan modes, offset, smoothing",
+  "how": "Pan position",
+  "howLabel": "Modulation method",
+  "hw": "Boss PN-2 Tremolo/Pan",
+  "manual": "https://www.soundtoys.com/wp-content/uploads/PanMan-Manual.pdf",
+  "manualType": "manual",
+  "name": "PanMan",
+  "others": "Cableguys PanShaper",
+  "own": "Trem Control",
+  "sub": "Stereo / panning / sub",
+  "use": "Rhythmic auto-panning"
+ },
+ "pedalz": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "Pedal-like overdrive and distortion for the same guitar drive."
+   },
+   {
+    "m": "Neural DSP",
+    "n": "Archetype series (pedal sections)",
+    "w": "Full guitar suites with drive and fuzz pedals in front of amps."
+   }
+  ],
+  "based": "DOD 250, Marshall Guv'nor, Boss SD-1, EHX Big Muff, Supa Fuzz styles",
+  "brand": "Analog Obsession",
+  "category": "Guitar & Amp",
+  "circuit": "Pedal clipping circuits (diode / transistor)",
+  "controls": "5 pedals: DODOD, GUNNER, OVERDIVER, PIGPIE, ZUPAA",
+  "era": "1960s-90s",
+  "hw": "Ibanez Tube Screamer, ProCo RAT",
+  "name": "PEDALz",
+  "others": "Neural DSP pedals",
+  "own": "AHEAD",
+  "sub": "Amp / pedal / cab",
+  "use": "Guitar drive and fuzz"
+ },
+ "pitch-drift": {
+  "alts": [
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Wobble for the same organic detune."
+   }
+  ],
+  "based": "Drift algorithm from Super VHS",
+  "brand": "BABY Audio",
+  "category": "Modulation Pitch & Stereo",
+  "controls": "Depth, speed",
+  "how": "Pitch drift",
+  "howLabel": "Modulation method",
+  "hw": "Tape and cassette machines (wow)",
+  "manual": "https://babyaud.io/freebies",
+  "manualType": "product",
+  "name": "Pitch Drift",
+  "others": "XLN RC-20 wobble",
+  "own": "Wow Control",
+  "sub": "Modulation / pitch",
+  "use": "Organic detune"
+ },
+ "poortec": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PuigTec EQP-1A",
+    "w": "Models the same Pultec EQP-1A boost-and-cut low end and silky top."
+   },
+   {
+    "m": "Softube",
+    "n": "Tube-Tech PE 1C",
+    "w": "A Pultec-style passive tube EQ with the same broad shelving."
+   }
+  ],
+  "based": "Pultec EQP-1A",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "era": "1950s",
+  "how": "Passive Pultec-style, stepped",
+  "howLabel": "EQ design",
+  "hw": "Warm Audio EQP-WA, Klark Teknik EQP-KT",
+  "manual": "https://www.patreon.com/posts/poortec-119632465",
+  "manualType": "product",
+  "name": "POORTEC",
+  "others": "Waves PuigTec",
+  "own": "Rare, UADx EQP-1A",
+  "sub": "Pultec style",
+  "use": "Pultec-style tone shaping with a twist"
+ },
+ "porta-pre": {
+  "alts": [
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Tape, noise and distortion modules for the same worn cassette grit."
+   },
+   {
+    "m": "Wavesfactory",
+    "n": "Cassette",
+    "w": "A cassette-deck emulation with the same hiss, wobble and saturation."
+   },
+   {
+    "m": "Caelum Audio",
+    "n": "Tape Cassette 2",
+    "w": "Free cassette tone with saturation, noise and wow: the same 4-track feel."
+   }
+  ],
+  "based": "Tascam 424 cassette Portastudio preamp (maker cites the '424')",
+  "brand": "Audio Hertz",
+  "category": "Preamps",
+  "circuit": "Solid-state",
+  "controls": "Preamp and drive",
+  "era": "1990s",
+  "hw": "Tascam 424 Portastudio, Tascam 244",
+  "manual": "https://audiohertz.com/product/portapre/",
+  "manualType": "product",
+  "name": "Porta.pre",
+  "others": "XLN RC-20, Wavesfactory Cassette",
+  "own": "VHS, PreBOX",
+  "sub": "Preamp",
+  "use": "Gritty cassette 4-track drive"
+ },
+ "prebox": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "Several analog-inspired drive styles in one plugin: the same 'audition many colours' workflow."
+   },
+   {
+    "m": "Kazrog",
+    "n": "True Iron",
+    "w": "Switchable transformer and preamp colours, for the same subtle hardware flavours."
+   },
+   {
+    "m": "IK Multimedia",
+    "n": "Saturator X",
+    "w": "Many hardware-inspired saturation models in one plugin, like PreBOX's modes."
+   }
+  ],
+  "based": "11 modes: Hamptone tube, SSL 9K, tape color, REDD.47, Neve 1081, Alembic F2B, Quad Eight, Ampex AM-10, Altec 1566A, Fairchild 692, last mode disputed (V76 or '1176 vacuum')",
+  "brand": "Analog Obsession",
+  "category": "Preamps",
+  "circuit": "Mix of tube and solid-state by mode",
+  "controls": "Selectable models; filters reportedly V76-based",
+  "era": "1950s-90s",
+  "hw": "Telefunken V76, EMI REDD.47",
+  "name": "PreBOX",
+  "others": "Kazrog True Iron, NoiseAsh preamp packs",
+  "own": "MythPre, Porta.pre",
+  "sub": "Preamp",
+  "use": "Auditioning many preamp colors"
+ },
+ "rare": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PuigTec EQP-1A",
+    "w": "Models the same Pultec EQP-1A boost-and-cut low end and silky top."
+   },
+   {
+    "m": "Softube",
+    "n": "Tube-Tech PE 1C",
+    "w": "A Pultec-style passive tube EQ with the same broad shelving."
+   }
+  ],
+  "based": "Pultec EQP-1A",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Passive LC EQ, tube make-up gain",
+  "era": "1950s",
+  "how": "Passive LC, stepped; boost and cut on one band",
+  "howLabel": "EQ design",
+  "hw": "Warm Audio EQP-WA, Tube-Tech PE 1C, Klark Teknik EQP-KT",
+  "manual": "https://www.patreon.com/posts/90832098",
+  "manualType": "product",
+  "name": "Rare",
+  "others": "Waves PuigTec",
+  "own": "RareSE, POORTEC, UADx EQP-1A",
+  "sub": "Pultec style",
+  "use": "Big lows and silky highs"
+ },
+ "rarese": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PuigTec EQP-1A",
+    "w": "Models the same Pultec EQP-1A boost-and-cut low end and silky top."
+   },
+   {
+    "m": "Softube",
+    "n": "Tube-Tech PE 1C",
+    "w": "A Pultec-style passive tube EQ with the same broad shelving."
+   }
+  ],
+  "based": "Pultec EQP-1A",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Passive EQ, tube-style",
+  "era": "1950s",
+  "how": "Passive LC, stepped",
+  "howLabel": "EQ design",
+  "hw": "Warm Audio EQP-WA, Tube-Tech PE 1C",
+  "manual": "https://www.patreon.com/posts/90832098",
+  "manualType": "product",
+  "name": "RareSE",
+  "others": "Softube Tube-Tech PE 1C",
+  "own": "Rare, UADx EQP-1A",
+  "sub": "Pultec style",
+  "use": "Alternate Rare version"
+ },
+ "razorclip": {
+  "alts": [
+   {
+    "m": "Kazrog",
+    "n": "KClip 3",
+    "w": "A clipper with several curves for the same peak shaving."
+   },
+   {
+    "m": "SIR Audio Tools",
+    "n": "StandardCLIP",
+    "w": "A clean-to-soft clipper for drums and bus."
+   },
+   {
+    "m": "Softube",
+    "n": "Clipper",
+    "w": "Simple clipping for the same peak control."
+   }
+  ],
+  "based": "5 analog circuit types",
+  "brand": "Analog Obsession",
+  "category": "Dynamics Tools",
+  "circuit": "Tape, transformer, BJT, tube, diode modes",
+  "controls": "Gain, output +/-24 dB, blend",
+  "how": "Instant clipping; no attack or release",
+  "howLabel": "Detection method",
+  "hw": "Lavry Gold converters (pushed into clipping)",
+  "manual": "https://www.patreon.com/posts/151529497",
+  "manualType": "product",
+  "name": "RazorClip",
+  "others": "Kazrog KClip",
+  "own": "VCME Soft Clip",
+  "sub": "Limiter / clipper",
+  "use": "Shaving drum and bus peaks"
+ },
+ "relife": {
+  "alts": [
+   {
+    "m": "Slate Digital",
+    "n": "Fresh Air",
+    "w": "Free high-frequency enhancement for waking up dull tracks."
+   },
+   {
+    "m": "iZotope",
+    "n": "Exciter (Ozone)",
+    "w": "Multiband excitement for the same brightness and life."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "circuit": "Dynamic EQ-style bands",
+  "controls": "Input, Shape, Life, mix, output, 4x oversampling",
+  "how": "Adds brightness and presence dynamically",
+  "howLabel": "Harmonic character",
+  "hw": "Aphex Aural Exciter",
+  "manual": "https://www.patreon.com/posts/58488732",
+  "manualType": "product",
+  "name": "ReLife",
+  "others": "Slate Fresh Air",
+  "own": "ADPTR Hype",
+  "sub": "Saturation / color",
+  "use": "Waking up dull tracks"
+ },
+ "rift-filter-lite": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Volcano 3",
+    "w": "Modulated filters for the same morphing filter movement."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "FilterFreak",
+    "w": "Animated resonant filters for similar sweeps."
+   }
+  ],
+  "brand": "Minimal Audio",
+  "category": "Lo-Fi & Creative",
+  "controls": "24 filters, morph, stereo spread, pitch snap, MIDI tracking",
+  "how": "Morphing filters",
+  "howLabel": "Degradation method",
+  "hw": "Moog MF-101 lowpass filter",
+  "manual": "https://www.minimal.audio/products/rift-filter-lite",
+  "manualType": "product",
+  "name": "Rift Filter Lite",
+  "others": "FabFilter Volcano",
+  "own": "Ghz Lohi 3",
+  "sub": "Filter / weird",
+  "use": "Morphing filter movement"
+ },
+ "room041": {
+  "alts": [
+   {
+    "m": "Valhalla DSP",
+    "n": "ValhallaPlate",
+    "w": "Plate reverb for the same vocal and snare plate."
+   },
+   {
+    "m": "Waves",
+    "n": "Abbey Road Plates",
+    "w": "EMT 140 plate models, the same type Room041 is based on."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "EMT 140",
+    "w": "UA's EMT 140 plate model."
+   }
+  ],
+  "based": "EMT 140 plate",
+  "brand": "Analog Obsession",
+  "category": "Delay Reverb & Space",
+  "circuit": "Electromechanical plate",
+  "era": "1957",
+  "how": "Plate (modeled steel sheet)",
+  "howLabel": "Engine",
+  "hw": "EMT 240 gold foil plate",
+  "name": "Room041",
+  "others": "Valhalla Plate, Waves Abbey Road Plates",
+  "own": "Pure Plate",
+  "sub": "Reverb",
+  "use": "Vocal and snare plate"
+ },
+ "rx-12-de-click": {
+  "alts": [
+   {
+    "m": "Acon Digital (Restoration Suite)",
+    "n": "DeClick",
+    "w": "Click and crackle removal for the same mouth-noise cleanup."
+   },
+   {
+    "m": "Steinberg",
+    "n": "SpectraLayers",
+    "w": "Spectral editing to paint out clicks by hand."
+   }
+  ],
+  "brand": "iZotope",
+  "category": "Repair & Vocal",
+  "manual": "https://docs.izotope.com/rx12/en/index-en.html",
+  "manualType": "manual",
+  "name": "RX 12 De-click",
+  "others": "Acon Restoration",
+  "own": "Brusfri",
+  "sub": "Repair / noise",
+  "use": "Clicks and mouth noise"
+ },
+ "rx-12-de-clip": {
+  "alts": [
+   {
+    "m": "Acon Digital (Restoration Suite)",
+    "n": "DeClip",
+    "w": "Rebuilds clipped peaks, the same repair."
+   },
+   {
+    "m": "Steinberg",
+    "n": "SpectraLayers",
+    "w": "Spectral repair tools including declipping."
+   }
+  ],
+  "brand": "iZotope",
+  "category": "Repair & Vocal",
+  "manual": "https://docs.izotope.com/rx12/en/index-en.html",
+  "manualType": "manual",
+  "name": "RX 12 De-clip",
+  "others": "Acon DeClip",
+  "own": "Repair Assistant",
+  "sub": "Repair / noise",
+  "use": "Repairing clipped audio"
+ },
+ "rx-12-de-hum": {
+  "alts": [
+   {
+    "m": "Acon Digital (Restoration Suite)",
+    "n": "DeHum",
+    "w": "Removes mains hum and harmonics, the same job."
+   },
+   {
+    "m": "Waves",
+    "n": "Z-Noise / X-Hum",
+    "w": "Hum and noise removal."
+   }
+  ],
+  "brand": "iZotope",
+  "category": "Repair & Vocal",
+  "manual": "https://docs.izotope.com/rx12/en/index-en.html",
+  "manualType": "manual",
+  "name": "RX 12 De-hum",
+  "others": "Acon DeHum",
+  "own": "Brusfri",
+  "sub": "Repair / noise",
+  "use": "Mains hum"
+ },
+ "rx-12-de-reverb": {
+  "alts": [
+   {
+    "m": "Acon Digital",
+    "n": "DeVerberate",
+    "w": "Reduces room reverb, the same job."
+   },
+   {
+    "m": "Waves",
+    "n": "Clarity Vx DeReverb",
+    "w": "AI-based de-reverb for voice."
+   }
+  ],
+  "brand": "iZotope",
+  "category": "Repair & Vocal",
+  "manual": "https://docs.izotope.com/rx12/en/index-en.html",
+  "manualType": "manual",
+  "name": "RX 12 De-reverb",
+  "others": "Acon DeVerberate",
+  "own": "Repair Assistant",
+  "sub": "Repair / noise",
+  "use": "Reducing room sound"
+ },
+ "rx-12-repair-assistant": {
+  "alts": [
+   {
+    "m": "Acon Digital",
+    "n": "Restoration Suite",
+    "w": "A set of repair tools for the same cleanup jobs, without the guided assistant."
+   },
+   {
+    "m": "Steinberg",
+    "n": "SpectraLayers",
+    "w": "Spectral editing with repair processes."
+   }
+  ],
+  "brand": "iZotope",
+  "category": "Repair & Vocal",
+  "manual": "https://docs.izotope.com/rx12/en/index-en.html",
+  "manualType": "manual",
+  "name": "RX 12 Repair Assistant",
+  "others": "Acon Restoration Suite",
+  "own": "RX modules",
+  "sub": "Repair / noise",
+  "use": "Guided cleanup"
+ },
+ "rx-12-voice-de-noise": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Clarity Vx",
+    "w": "AI voice noise removal for the same job."
+   },
+   {
+    "m": "Waves",
+    "n": "NS1",
+    "w": "Simple one-fader voice noise reduction."
+   }
+  ],
+  "brand": "iZotope",
+  "category": "Repair & Vocal",
+  "hw": "CEDAR DNS",
+  "manual": "https://docs.izotope.com/rx12/en/index-en.html",
+  "manualType": "manual",
+  "name": "RX 12 Voice De-noise",
+  "others": "Waves NS1",
+  "own": "Brusfri",
+  "sub": "Repair / noise",
+  "use": "Voice noise reduction"
+ },
+ "saturn-2": {
+  "alts": [
+   {
+    "m": "iZotope",
+    "n": "Trash",
+    "w": "Multiband distortion with filters for the same flexible saturation."
+   },
+   {
+    "m": "Wavesfactory",
+    "n": "Spectre",
+    "w": "Frequency-targeted saturation for the same per-band harmonics."
+   }
+  ],
+  "brand": "FabFilter",
+  "category": "Saturation & Tape",
+  "circuit": "Models of tube, tape, transformer, amp",
+  "controls": "Multiband, drive, tone, modulation, linear phase option",
+  "how": "Selectable tube, tape, transformer and amp styles",
+  "howLabel": "Harmonic character",
+  "manual": "https://www.fabfilter.com/downloads/pdf/help/ffsaturn2-manual.pdf",
+  "manualType": "manual",
+  "name": "Saturn 2",
+  "others": "iZotope Trash",
+  "own": "IVGI2",
+  "sub": "Saturation / color",
+  "use": "Multiband saturation on anything"
+ },
+ "shadow-hills-class-a-mastering-comp": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Shadow Hills Mastering Compressor",
+    "w": "UA's model of the same Shadow Hills unit."
+   }
+  ],
+  "based": "Shadow Hills Mastering Compressor",
+  "brand": "Plugin Alliance",
+  "category": "Compressors",
+  "circuit": "Class A, switchable output transformers (nickel, iron, steel)",
+  "controls": "Separate opto and discrete sections, sidechain HPF",
+  "era": "2000s",
+  "how": "Opto stage plus discrete stage with stepped timing",
+  "howLabel": "Attack / release character",
+  "hw": "Manley Variable Mu, Elysia alpha compressor",
+  "manual": "https://files.plugin-alliance.com/products/shadow_hills_class_a_mastering_comp/shadow_hills_class_a_mastering_comp_manual.pdf",
+  "manualType": "manual",
+  "name": "Shadow Hills Class A Mastering Comp",
+  "others": "UAD Shadow Hills",
+  "own": "Bettermaker Bus Compressor",
+  "sub": "VCA / bus",
+  "use": "Mastering and mix bus"
+ },
+ "specomp": {
+  "alts": [
+   {
+    "m": "oeksound",
+    "n": "soothe2",
+    "w": "Spectral, frequency-dependent dynamic control for the same smooth tonal compression."
+   },
+   {
+    "m": "Soundtheory",
+    "n": "Gullfoss",
+    "w": "Automatic spectral balancing for the same evening-out across frequency."
+   }
+  ],
+  "based": "SSL (community, doubtful)",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "controls": "Analog-style spectral compressor",
+  "how": "Separate detection per spectral band",
+  "howLabel": "Attack / release character",
+  "name": "SPECOMP",
+  "others": "oeksound soothe2",
+  "own": "ANINA",
+  "sub": "Multi-mode / modern",
+  "use": "Spectral compression"
+ },
+ "spl-de-esser": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-DS",
+    "w": "A transparent de-esser for the same natural sibilance control."
+   },
+   {
+    "m": "Waves",
+    "n": "DeEsser",
+    "w": "A simple, classic de-esser."
+   }
+  ],
+  "based": "SPL De-Esser hardware",
+  "brand": "Plugin Alliance",
+  "category": "Dynamics Tools",
+  "how": "Automatic sibilance detection",
+  "howLabel": "Detection method",
+  "hw": "dbx 902",
+  "manual": "https://files.plugin-alliance.com/products/spl_de-esser/spl_de-esser_manual.pdf",
+  "manualType": "manual",
+  "name": "SPL De-Esser",
+  "others": "FabFilter Pro-DS",
+  "own": "LOADES",
+  "sub": "Gate / de-esser / resonance / riding",
+  "use": "Natural vocal de-essing"
+ },
+ "spl-de-esser-dual-band": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-DS",
+    "w": "A transparent de-esser for the same natural sibilance control."
+   },
+   {
+    "m": "Waves",
+    "n": "DeEsser",
+    "w": "A simple, classic de-esser."
+   }
+  ],
+  "based": "SPL",
+  "brand": "Plugin Alliance",
+  "category": "Dynamics Tools",
+  "how": "Two sibilance bands",
+  "howLabel": "Detection method",
+  "hw": "SPL Dual-Band De-Esser",
+  "manual": "https://files.plugin-alliance.com/products/spl_de-esser/spl_de-esser_manual.pdf",
+  "manualType": "manual",
+  "name": "SPL De-Esser Dual-Band",
+  "others": "FabFilter Pro-DS",
+  "own": "SPL De-Esser",
+  "sub": "Gate / de-esser / resonance / riding",
+  "use": "Two sibilance ranges"
+ },
+ "spl-hawkeye": {
+  "alts": [
+   {
+    "m": "iZotope",
+    "n": "Insight 2",
+    "w": "Detailed mastering metering: loudness, spectrum, stereo."
+   },
+   {
+    "m": "Voxengo",
+    "n": "SPAN Plus",
+    "w": "Spectrum and statistics for detailed analysis."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "Metering & Mastering",
+  "hw": "RTW TouchMonitor",
+  "manual": "https://files.plugin-alliance.com/products/spl_hawkeye/spl_hawkeye_manual.pdf",
+  "manualType": "manual",
+  "name": "SPL HawkEye",
+  "others": "iZotope Insight",
+  "own": "mvMeter2",
+  "sub": "Metering / referencing",
+  "use": "Detailed mastering analysis"
+ },
+ "ssq": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "SSL E-Channel",
+    "w": "Models the same E-series EQ, with the same surgical console bands."
+   },
+   {
+    "m": "Solid State Logic",
+    "n": "SSL Native Channel Strip 2",
+    "w": "SSL's own E/G-style EQ for the same sharp, focused moves."
+   }
+  ],
+  "based": "SSL E-series EQ",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "IC op-amp",
+  "controls": "4x oversampling",
+  "era": "Late 1970s-80s",
+  "how": "Active, fully sweepable parametric",
+  "howLabel": "EQ design",
+  "hw": "SSL E-series 242 EQ, SSL 611 EQ",
+  "manual": "https://www.patreon.com/posts/ssq-54598496",
+  "manualType": "product",
+  "name": "SSQ",
+  "others": "Waves SSL E-Channel",
+  "own": "bx_console SSL 4000 E",
+  "sub": "Console / vintage character",
+  "use": "Surgical console EQ"
+ },
+ "steq": {
+  "alts": [
+   {
+    "m": "Slate Digital",
+    "n": "Virtual Mix Rack",
+    "w": "Small-console-style EQ modules for the same broad colour; no Studer 169 model that we know of."
+   },
+   {
+    "m": "Softube",
+    "n": "Tonelux Tilt",
+    "w": "For the same broad, gentle tone moves."
+   }
+  ],
+  "based": "Studer 169 EQ",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "Solid-state",
+  "era": "Late 1970s-80s",
+  "how": "Active, broad fixed bands",
+  "howLabel": "EQ design",
+  "hw": "Studer 169 console",
+  "manual": "https://www.patreon.com/posts/steq-35318911",
+  "manualType": "product",
+  "name": "STEQ",
+  "others": "Softube console EQs",
+  "own": "G395a",
+  "sub": "Console / vintage character",
+  "use": "Broad small-console color"
+ },
+ "stereosavage-elements": {
+  "alts": [
+   {
+    "m": "iZotope",
+    "n": "Ozone Imager",
+    "w": "Free, quick stereo width control."
+   },
+   {
+    "m": "Waves",
+    "n": "S1 Stereo Imager",
+    "w": "Classic width control for the same quick job."
+   }
+  ],
+  "brand": "Plugin Boutique",
+  "category": "Modulation Pitch & Stereo",
+  "how": "Stereo widening",
+  "howLabel": "Modulation method",
+  "manual": "https://www.pluginboutique.com/products/9785-StereoSavage-2-Elements",
+  "manualType": "product",
+  "name": "StereoSavage Elements",
+  "others": "iZotope Ozone Imager",
+  "own": "bx_stereomaker",
+  "sub": "Stereo / panning / sub",
+  "use": "Quick width"
+ },
+ "tbtech-cenozoix-compressor": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3",
+    "w": "Clean to coloured styles in one compressor, for any source."
+   }
+  ],
+  "based": "Algorithmic",
+  "brand": "Plugin Alliance",
+  "category": "Compressors",
+  "controls": "24 styles (12 vintage, 12 modern), harmonic control",
+  "how": "Peak or RMS detection; timing set per style",
+  "howLabel": "Attack / release character",
+  "hw": "Empirical Labs Distressor",
+  "manual": "https://files.plugin-alliance.com/products/tbt_cenozoix_compressor/tbt_cenozoix_compressor_manual.pdf",
+  "manualType": "manual",
+  "name": "TBTECH Cenozoix Compressor",
+  "others": "FabFilter Pro-C 3",
+  "own": "Zip",
+  "sub": "Multi-mode / modern",
+  "use": "Clean to colored, any source"
+ },
+ "tdr-kotelnikov": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3",
+    "w": "A transparent, flexible compressor for the same mix and master duty."
+   },
+   {
+    "m": "Softube",
+    "n": "Weiss DS1-MK3",
+    "w": "A clean mastering compressor for the same transparent control."
+   }
+  ],
+  "based": "Digital design",
+  "brand": "Tokyo Dawn Labs",
+  "category": "Compressors",
+  "controls": "Sidechain HPF, mix",
+  "how": "Separate peak and RMS release",
+  "howLabel": "Attack / release character",
+  "hw": "Weiss DS1-MK3",
+  "manual": "https://docs.tokyodawn.net/kotelnikov-manual/",
+  "manualType": "manual",
+  "name": "TDR Kotelnikov",
+  "others": "FabFilter Pro-C 3",
+  "own": "Cenozoix",
+  "sub": "Multi-mode / modern",
+  "use": "Transparent mix and master compression"
+ },
+ "tdr-nova": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "Parametric EQ with dynamic bands for the same resonance taming and de-essing."
+   },
+   {
+    "m": "Waves",
+    "n": "F6 Floating-Band Dynamic EQ",
+    "w": "A six-band dynamic EQ for the same level-dependent cuts."
+   },
+   {
+    "m": "oeksound",
+    "n": "soothe2",
+    "w": "Automatic resonance suppression, for the same harshness control without placing bands."
+   }
+  ],
+  "brand": "Tokyo Dawn Labs",
+  "category": "EQ",
+  "controls": "HP/LP, sidechain",
+  "how": "Parallel dynamic EQ",
+  "howLabel": "EQ design",
+  "hw": "Weiss EQ1 (dynamic)",
+  "manual": "https://docs.tokyodawn.net/nova-manual/",
+  "manualType": "manual",
+  "name": "TDR Nova",
+  "others": "FabFilter Pro-Q 4",
+  "own": "ZL Equalizer 2",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Dynamic EQ for resonances, de-essing"
+ },
+ "tdr-prism": {
+  "alts": [
+   {
+    "m": "Voxengo",
+    "n": "SPAN",
+    "w": "A free spectrum analyser for the same frequency and stereo checks."
+   },
+   {
+    "m": "iZotope",
+    "n": "Insight 2",
+    "w": "Metering suite with spectrum, loudness and stereo views."
+   }
+  ],
+  "brand": "Tokyo Dawn Labs",
+  "category": "EQ",
+  "how": "Analyzer only",
+  "howLabel": "EQ design",
+  "manual": "https://docs.tokyodawn.net/tdr-prism-manual/",
+  "manualType": "manual",
+  "name": "TDR Prism",
+  "others": "Voxengo SPAN",
+  "own": "ZL Spectrum Equalizer",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Spectrum analysis"
+ },
+ "tdr-vos-slickeq": {
+  "alts": [
+   {
+    "m": "Sonnox",
+    "n": "Oxford EQ",
+    "w": "A clean, musical mix and master EQ."
+   },
+   {
+    "m": "Tokyo Dawn Labs",
+    "n": "SlickEQ M",
+    "w": "The paid mastering version, with more EQ curves and M/S."
+   }
+  ],
+  "brand": "Tokyo Dawn Labs",
+  "category": "EQ",
+  "controls": "3 bands plus HPF, output saturation models, auto gain",
+  "how": "Digital, 3 broad bands with saturation",
+  "howLabel": "EQ design",
+  "manual": "https://docs.tokyodawn.net/slickeq-manual/",
+  "manualType": "manual",
+  "name": "TDR VOS SlickEQ",
+  "others": "Sonnox Oxford EQ",
+  "own": "TDR Nova",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Musical mix and master EQ"
+ },
+ "tensjr": {
+  "alts": [
+   {
+    "m": "AudioThing",
+    "n": "Springs",
+    "w": "Spring reverb models for the same guitar, snare and vocal spring."
+   },
+   {
+    "m": "Softube",
+    "n": "Spring Reverb",
+    "w": "A classic spring tank emulation."
+   }
+  ],
+  "brand": "Klanghelm",
+  "category": "Delay Reverb & Space",
+  "controls": "Size, decay, tone",
+  "how": "Spring (modeled tank)",
+  "howLabel": "Engine",
+  "hw": "Accutronics spring tanks, AKG BX20, Fender 6G15 reverb unit",
+  "manual": "https://klanghelm.com/docs/TENSjr-manual.pdf",
+  "manualType": "manual",
+  "name": "TENSjr",
+  "others": "AudioThing Springs",
+  "own": "UADx Galaxy spring",
+  "sub": "Reverb",
+  "use": "Guitar, snare and vocal spring"
+ },
+ "thebus": {
+  "alts": [
+   {
+    "m": "Cytomic",
+    "n": "The Glue",
+    "w": "An SSL-style bus compressor for the same glue."
+   },
+   {
+    "m": "Solid State Logic",
+    "n": "SSL Native Bus Compressor 2",
+    "w": "A classic VCA bus compressor for the same bus duty."
+   }
+  ],
+  "based": "Developer's own circuit with a familiar-looking UI; not a clone",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "how": "Three attack steps (0.1, 10, 30 ms) and three release steps (50, 400, 800 ms)",
+  "howLabel": "Attack / release character",
+  "hw": "SSL G-series bus compressor, API 2500",
+  "manual": "https://www.patreon.com/analogobsession/posts/thebus-163129163",
+  "manualType": "product",
+  "name": "TheBus",
+  "others": "The Glue",
+  "own": "BUSTERse",
+  "sub": "VCA / bus",
+  "use": "Bus compression"
+ },
+ "thedi": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "REDDI",
+    "w": "A coloured tube DI model for the same bass and guitar weight."
+   },
+   {
+    "m": "Arturia",
+    "n": "Pre 1973",
+    "w": "A preamp drive model that gives a similar coloured DI weight on bass and keys."
+   }
+  ],
+  "based": "'Famous colored DI box' (unit not named)",
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "controls": "Level, mix, power",
+  "how": "Transformer DI colour",
+  "howLabel": "Harmonic character",
+  "hw": "A-Designs REDDI, Avalon U5",
+  "manual": "https://www.patreon.com/analogobsession/posts/thedi-165629782",
+  "manualType": "product",
+  "name": "THEDI",
+  "others": "Noble / REDDI-style plugins",
+  "own": "MythPre",
+  "sub": "Saturation / color",
+  "use": "DI color on bass, guitar, keys"
+ },
+ "themachine": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "J37 Tape",
+    "w": "Abbey Road tape machine emulation for the same tape saturation and movement."
+   },
+   {
+    "m": "Softube",
+    "n": "Tape",
+    "w": "A simple tape model for the same saturation."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "Studer A800",
+    "w": "A classic multitrack tape model for the same tape colour."
+   }
+  ],
+  "based": "Vintage tube tape machine (unnamed)",
+  "brand": "Analog Obsession",
+  "category": "Saturation & Tape",
+  "circuit": "Tube",
+  "controls": "Input, drive, 7.5/15 IPS, wow and flutter, noise, bias",
+  "how": "Tape saturation, head bump, wow and flutter",
+  "howLabel": "Harmonic character",
+  "hw": "Ampex 351, Studer J37",
+  "manual": "https://www.patreon.com/analogobsession/posts/themachine-173345538",
+  "manualType": "product",
+  "name": "TheMachine",
+  "others": "Softube Tape, Waves J37",
+  "own": "UADx Oxide",
+  "sub": "Tape",
+  "use": "Tape saturation and movement"
+ },
+ "tilta": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Tonelux Tilt",
+    "w": "The same one-knob tilt: brighter or darker around a pivot."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Dangerous BAX EQ Master",
+    "w": "Broad shelves for the same overall brightness moves."
+   }
+  ],
+  "based": "Tilt EQ",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "controls": " Selectable center frequency, high and low filters",
+  "how": "Tilt around a selectable pivot",
+  "howLabel": "EQ design",
+  "hw": "Tonelux Tilt",
+  "manual": "https://www.patreon.com/posts/tilta-63538579",
+  "manualType": "product",
+  "name": "TILTA",
+  "others": "Softube Tonelux Tilt",
+  "own": "Ghz Tiltshift 3, ANINA tilt",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "One-knob brighter or darker"
+ },
+ "timemachine": {
+  "alts": [
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Vintage colour and filtering for the same instant era flavour."
+   },
+   {
+    "m": "Waves",
+    "n": "Abbey Road Vinyl",
+    "w": "Vinyl-era sound for the same old-record feel."
+   }
+  ],
+  "based": "Era-based filtering",
+  "brand": "Safari Pedals",
+  "category": "Lo-Fi & Creative",
+  "controls": "4 eras, drive, compression mix, noise samples, auto gain, blend",
+  "era": "1950s-80s",
+  "how": "Era filtering, noise and compression",
+  "howLabel": "Degradation method",
+  "manual": "https://safari-audio-manuals.pages.dev/Time_Machine_V2.pdf",
+  "manualType": "manual",
+  "name": "TimeMachine",
+  "others": "XLN RC-20",
+  "own": "VHS, Vulf",
+  "sub": "Lo-fi / sample rate",
+  "use": "Instant 50s-80s flavor"
+ },
+ "tone3000": {
+  "alts": [
+   {
+    "m": "Steven Atkinson (free)",
+    "n": "Neural Amp Modeler",
+    "w": "The open capture format TONE3000 hosts: the same captured amps and pedals."
+   },
+   {
+    "m": "IK Multimedia",
+    "n": "ToneX",
+    "w": "AI amp and pedal captures for the same 'load a captured rig' workflow."
+   }
+  ],
+  "based": "Neural amp captures",
+  "brand": "TONE3000",
+  "category": "Guitar & Amp",
+  "circuit": "Depends on capture",
+  "controls": "Capture library",
+  "hw": "Kemper Profiler, Neural DSP Quad Cortex",
+  "manual": "https://www.tone3000.com/guides/tone3000-plugin",
+  "manualType": "manual",
+  "name": "TONE3000",
+  "others": "Neural Amp Modeler, IK AmpliTube",
+  "own": "PEDALz, KABIN",
+  "sub": "Amp / pedal / cab",
+  "use": "Loading captured amps and pedals"
+ },
+ "toneshaper": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Tonelux Tilt",
+    "w": "Quick, broad tone shaping like ToneShaper's simple controls."
+   }
+  ],
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "controls": "Tone, Body",
+  "how": "Passive tone shaping",
+  "howLabel": "EQ design",
+  "hw": "Hi-fi Baxandall tone controls",
+  "manual": "https://www.patreon.com/analogobsession/posts/toneshaper-169700744",
+  "manualType": "product",
+  "name": "ToneShaper",
+  "others": "tilt EQs",
+  "own": "TILTA",
+  "sub": "Mastering / Baxandall / tilt",
+  "use": "Simple tone and body"
+ },
+ "transient-shaper": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "SPL Transient Designer Plus",
+    "w": "Attack and sustain shaping without threshold."
+   },
+   {
+    "m": "iZotope",
+    "n": "Neutron Transient Shaper",
+    "w": "Multiband transient shaping for frequency-targeted moves."
+   }
+  ],
+  "brand": "Softube",
+  "category": "Dynamics Tools",
+  "controls": "Sustain, punch",
+  "how": "Envelope difference with frequency focus",
+  "howLabel": "Detection method",
+  "hw": "SPL Transient Designer",
+  "manual": "https://softube.com/user-manuals/transient-shaper",
+  "manualType": "manual",
+  "name": "Transient Shaper",
+  "others": "Plugin Alliance SPL Transient Designer Plus",
+  "own": "TRAX",
+  "sub": "Transient shaper",
+  "use": "Attack/sustain, can target frequencies"
+ },
+ "trax": {
+  "alts": [
+   {
+    "m": "Plugin Alliance",
+    "n": "SPL Transient Designer Plus",
+    "w": "Models the SPL Transient Designer that TRAX is based on."
+   }
+  ],
+  "based": "SPL Transient Designer",
+  "brand": "Analog Obsession",
+  "category": "Dynamics Tools",
+  "controls": "Attack, sustain",
+  "era": "Late 1990s",
+  "how": "Envelope difference (attack vs sustain); level-independent",
+  "howLabel": "Detection method",
+  "manual": "https://www.patreon.com/posts/70970958",
+  "manualType": "product",
+  "name": "TRAX",
+  "others": "Plugin Alliance SPL Transient Designer Plus",
+  "own": "Softube Transient Shaper",
+  "sub": "Transient shaper",
+  "use": "More attack or sustain"
+ },
+ "treq": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Trident A-Range",
+    "w": "Trident console EQ: the same musical British-console voicing."
+   },
+   {
+    "m": "Arturia",
+    "n": "Pre TridA",
+    "w": "A Trident A-Range preamp and EQ for the same Trident colour on guitars and drums."
+   }
+  ],
+  "based": "Trident 80B",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "circuit": "IC op-amp",
+  "controls": "4 bands",
+  "era": "Early 1980s",
+  "how": "Active, sweepable 4-band",
+  "howLabel": "EQ design",
+  "hw": "Trident 80B 500 EQ",
+  "manual": "https://www.patreon.com/posts/34323331",
+  "manualType": "product",
+  "name": "TREQ",
+  "others": "Softube Trident A-Range",
+  "own": "Harqules",
+  "sub": "Console / vintage character",
+  "use": "Musical 4-band for guitars, drums"
+ },
+ "tuba": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Radiator",
+    "w": "A tube mixer emulation with the same warm, simple tube colour."
+   },
+   {
+    "m": "Arturia",
+    "n": "Pre V76",
+    "w": "A vintage tube preamp for the same warm console colour."
+   }
+  ],
+  "based": "DIY-modded famous tube console; community says UA 610-A",
+  "brand": "Analog Obsession",
+  "category": "Preamps",
+  "circuit": "Tube",
+  "controls": "Modded circuit",
+  "era": "1960s",
+  "hw": "UA 2-610",
+  "manual": "https://www.patreon.com/posts/49184069",
+  "manualType": "product",
+  "name": "TUBA",
+  "others": "Kazrog True Iron",
+  "own": "610-A, TuPRE",
+  "sub": "Preamp",
+  "use": "Warm tube console color"
+ },
+ "tupre": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "V76 Preamplifier",
+    "w": "A classic tube line and mic amp with the same thick tube colour."
+   },
+   {
+    "m": "Arturia",
+    "n": "Pre V76",
+    "w": "Another V76 tube preamp model for the same rich tube drive."
+   }
+  ],
+  "based": "Tube line amp with custom passive program EQ; community links to UA 610",
+  "brand": "Analog Obsession",
+  "category": "Preamps",
+  "circuit": "Tube",
+  "controls": "Passive program EQ",
+  "hw": "UA 2-610, Telefunken V72",
+  "manual": "https://www.patreon.com/posts/49184069",
+  "manualType": "product",
+  "name": "TuPRE",
+  "others": "UAD V76",
+  "own": "TUBA, MPReq",
+  "sub": "Preamp",
+  "use": "Tube line amp with tone shaping"
+ },
+ "uadx-1176-fet-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-76",
+    "w": "Models the same 1176 family of FET compressors."
+   },
+   {
+    "m": "Arturia",
+    "n": "Comp FET-76",
+    "w": "Another 1176 model for the same all-round FET duty."
+   }
+  ],
+  "based": "Universal Audio 1176 family",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "FET",
+  "how": "Attack 20-800 microseconds, release 50 ms-1.1 s",
+  "howLabel": "Attack / release character",
+  "hw": "UA 1176LN, Purple Audio MC77",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/34530260482324-1176-Classic-FET-Compressor-Manual",
+  "manualType": "manual",
+  "name": "UADx 1176 FET Compressor",
+  "others": "Arturia Comp FET-76",
+  "own": "FETish",
+  "sub": "FET",
+  "use": "General 1176 duty"
+ },
+ "uadx-1176-rev-a-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-76 (Bluey)",
+    "w": "Models the Blue Stripe Rev A: the same bright, dirty 1176."
+   },
+   {
+    "m": "Arturia",
+    "n": "Comp FET-76",
+    "w": "An 1176 model; push it for similar bright, aggressive FET colour."
+   }
+  ],
+  "based": "UREI 1176 Rev A 'Blue Stripe'",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "FET gain cell, discrete amps, output transformer",
+  "controls": "Input, output, attack, release, 4/8/12/20 ratios, all-buttons",
+  "era": "1967",
+  "how": "Attack 20-800 microseconds, release 50 ms-1.1 s",
+  "howLabel": "Attack / release character",
+  "hw": "UA 1176 Rev A reissue, Purple Audio MC77, Warm Audio WA76",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419447352980-UA-1176-Classic-Limiter-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx 1176 Rev A Compressor",
+  "others": "Waves CLA-76 Bluey",
+  "own": "FETish",
+  "sub": "FET",
+  "use": "Brightest, dirtiest 1176: vocals, room mics"
+ },
+ "uadx-1176ae-compressor": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "MC77",
+    "w": "Purple Audio's 1176-style compressor for the same gentler FET control."
+   },
+   {
+    "m": "Waves",
+    "n": "CLA-76",
+    "w": "1176 models; slower settings give a similar gentle vocal and bus sound."
+   }
+  ],
+  "based": "Universal Audio 1176AE 40th Anniversary",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "FET",
+  "controls": "Adds 2:1 ratio",
+  "era": "2008",
+  "how": "Adds an extra-slow attack setting",
+  "howLabel": "Attack / release character",
+  "hw": "UA 1176AE, Purple Audio MC77",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419447352980-UA-1176-Classic-Limiter-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx 1176AE Compressor",
+  "others": "UAD Purple Audio MC77",
+  "own": "1176LN",
+  "sub": "FET",
+  "use": "Gentler 1176 for vocals and bus"
+ },
+ "uadx-1176ln-rev-e-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-76",
+    "w": "Models the same 1176 family of FET compressors."
+   },
+   {
+    "m": "Arturia",
+    "n": "Comp FET-76",
+    "w": "Another 1176 model for the same all-round FET duty."
+   }
+  ],
+  "based": "UREI 1176LN Rev E",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "FET gain cell, Class A output, low-noise circuit",
+  "controls": "Same classic controls",
+  "era": "c.1970",
+  "how": "Attack 20-800 microseconds, release 50 ms-1.1 s",
+  "howLabel": "Attack / release character",
+  "hw": "UA 1176LN, Warm Audio WA76, Black Lion Seventeen",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419447352980-UA-1176-Classic-Limiter-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx 1176LN Rev E Compressor",
+  "others": "Waves CLA-76",
+  "own": "FETish",
+  "sub": "FET",
+  "use": "Standard all-round 1176"
+ },
+ "uadx-610-a-preamp-and-eq": {
+  "alts": [
+   {
+    "m": "Kazrog",
+    "n": "True Iron",
+    "w": "Tube and transformer colour without changing the tone much: a subtler take on the same warmth."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Radiator",
+    "w": "Tube mixer warmth with bass and treble controls, like the 610's simple EQ."
+   },
+   {
+    "m": "Arturia",
+    "n": "Pre V76",
+    "w": "Another vintage tube preamp, for the same tube-console character."
+   }
+  ],
+  "based": "UA 610 console preamp",
+  "brand": "Universal Audio",
+  "category": "Preamps",
+  "circuit": "Tube (12AX7-type), transformers",
+  "controls": "Gain, level, high/low shelves",
+  "era": "c.1960",
+  "hw": "UA 610 console modules, UA SOLO 610",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/17475989779860-UA-610-Tube-Preamp-EQ-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx 610-A Preamp and EQ",
+  "others": "Kazrog True Iron",
+  "own": "610-B, TUBA",
+  "sub": "Preamp",
+  "use": "Vintage tube color on vocals, bass, keys"
+ },
+ "uadx-610-b-preamp-and-eq": {
+  "alts": [
+   {
+    "m": "Arturia",
+    "n": "Pre V76",
+    "w": "A vintage tube preamp for the same warm, rounded colour."
+   },
+   {
+    "m": "Kazrog",
+    "n": "True Iron",
+    "w": "Transformer and tube colour for a subtler version of the same warmth."
+   }
+  ],
+  "based": "UA 2-610 / SOLO 610",
+  "brand": "Universal Audio",
+  "category": "Preamps",
+  "circuit": "Tube, transformers",
+  "controls": "Gain, level, selectable shelf frequencies",
+  "era": "2000s revision of 1960s design",
+  "hw": "UA SOLO 610",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/17475989779860-UA-610-Tube-Preamp-EQ-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx 610-B Preamp and EQ",
+  "others": "Slate FG preamps",
+  "own": "610-A",
+  "sub": "Preamp",
+  "use": "Smoother, more flexible 610"
+ },
+ "uadx-ampex-atr-102-master-tape": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Tape",
+    "w": "Tape saturation and glue for mix bus and mastering."
+   },
+   {
+    "m": "Waves",
+    "n": "J37 Tape",
+    "w": "Tape colour for the same bus glue."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "Studer A800",
+    "w": "UA's multitrack tape for similar tape character."
+   }
+  ],
+  "based": "Ampex ATR-102",
+  "brand": "Universal Audio",
+  "category": "Saturation & Tape",
+  "circuit": "Solid-state electronics",
+  "controls": "Tape formula, speed, head width, bias",
+  "era": "1976",
+  "how": "Tape compression and head bump",
+  "howLabel": "Harmonic character",
+  "hw": "Studer A80",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/28281608779540",
+  "manualType": "manual",
+  "name": "UADx Ampex ATR-102 Master Tape",
+  "others": "Waves J37, Softube Tape",
+  "own": "UADx Oxide",
+  "sub": "Tape",
+  "use": "Mastering and mix bus glue"
+ },
+ "uadx-api-vision-channel-strip": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "API Collection",
+    "w": "API 550 and 560 EQs and 2500 compressor: the same punchy API tone in separate modules."
+   },
+   {
+    "m": "Plugin Alliance",
+    "n": "Lindell 50 Series",
+    "w": "An API-style console strip with preamp, EQ and compressor, for the same forward drums and guitars."
+   },
+   {
+    "m": "Softube",
+    "n": "Console 1 American Class A",
+    "w": "An American console channel model with the same mid-forward punch."
+   }
+  ],
+  "based": "API Vision console modules",
+  "brand": "Universal Audio",
+  "category": "Channel Strips",
+  "circuit": "Discrete 2520 op-amps, transformers",
+  "controls": "Preamp, filters, gate, compressor, 550 and 560 EQ",
+  "era": "2000s (1960s-70s lineage)",
+  "how": "VCA compressor (225L) plus gate (235L)",
+  "howLabel": "Built-in dynamics",
+  "hw": "API 512c + 550A + 527 + 560",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419513327124-API-Vision-Channel-Strip-Manual",
+  "manualType": "manual",
+  "name": "UADx API Vision Channel Strip",
+  "others": "Waves API collection, Lindell 50 Series",
+  "own": "MERICA, COMBOX",
+  "sub": "Channel strip",
+  "use": "Punchy drums, guitars, bass"
+ },
+ "uadx-century-tube-channel-strip": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "Avalon VT-737 Tube Channel Strip",
+    "w": "Tube preamp then opto compressor and EQ: the same warm tube-into-opto vocal chain."
+   },
+   {
+    "m": "Softube",
+    "n": "Tube-Tech Classic Channel mk II",
+    "w": "Tube preamp, Pultec-style EQ and CL 1B opto compressor: the same smooth tube channel."
+   }
+  ],
+  "based": "Vintage-style tube preamp and optical leveler (UA names no single unit)",
+  "brand": "Universal Audio",
+  "category": "Channel Strips",
+  "circuit": "Tube preamp, autoformer-driven opto cell",
+  "controls": "Mic/line, 80 Hz HPF, -20 dB pad; 3-band EQ (110 Hz low shelf, 300 Hz-7.2 kHz mid, 10 kHz high shelf); one-knob opto Compression",
+  "how": "One-knob optical leveler",
+  "howLabel": "Built-in dynamics",
+  "hw": "UA LA-610 MkII, UA 6176, Avalon VT-737sp",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/11912560531860-Century-Tube-Channel-Strip-Manual",
+  "manualType": "manual",
+  "name": "UADx Century Tube Channel Strip",
+  "others": "Avalon VT-737-style strips",
+  "own": "610-A, 610-B, LA-2A",
+  "sub": "Channel strip",
+  "use": "Warm one-knob-style vocal and instrument chain"
+ },
+ "uadx-fairchild-660-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PuigChild 660",
+    "w": "Models the same Fairchild 660."
+   }
+  ],
+  "based": "Fairchild 660 (mono)",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "Tube, 6386 variable-mu, transformers",
+  "controls": "Input, threshold, time constants",
+  "era": "Late 1950s",
+  "how": "Six time-constant settings (attack and release together)",
+  "howLabel": "Attack / release character",
+  "hw": "EAR 660, Gyraf Gyratec X",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/13293388042900-Fairchild-Tube-Limiter-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx Fairchild 660 Compressor",
+  "others": "Waves PuigChild 660",
+  "own": "MuChild, VariMoon",
+  "sub": "Vari-mu / tube",
+  "use": "Lush vocal, bass, drum compression"
+ },
+ "uadx-fairchild-670-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PuigChild 670",
+    "w": "Models the same stereo Fairchild 670 for bus and mastering glue."
+   },
+   {
+    "m": "Pulsar Audio",
+    "n": "Pulsar Mu",
+    "w": "A modern vari-mu bus compressor for the same glue."
+   }
+  ],
+  "based": "Fairchild 670 (stereo)",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "Tube, 6386 variable-mu",
+  "controls": "Left/Right or Lat/Vert, time constants",
+  "era": "Late 1950s",
+  "how": "Six time-constant settings (attack and release together)",
+  "howLabel": "Attack / release character",
+  "hw": "Manley Variable Mu, Thermionic Culture Phoenix",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/13293388042900-Fairchild-Tube-Limiter-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx Fairchild 670 Compressor",
+  "others": "Waves PuigChild 670",
+  "own": "MuChild",
+  "sub": "Vari-mu / tube",
+  "use": "Stereo bus and mastering glue"
+ },
+ "uadx-galaxy-tape-echo": {
+  "alts": [
+   {
+    "m": "Arturia",
+    "n": "Tape-201",
+    "w": "Models the same RE-201 Space Echo."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "EchoBoy",
+    "w": "Its Space Echo style gives the same warbly tape repeats."
+   }
+  ],
+  "based": "Roland RE-201 Space Echo",
+  "brand": "Universal Audio",
+  "category": "Delay Reverb & Space",
+  "circuit": "Solid-state electronics",
+  "controls": "Mode selector, repeat rate, intensity",
+  "era": "1974",
+  "how": "Tape loop with spring reverb",
+  "howLabel": "Engine",
+  "hw": "Boss RE-202",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419513003668",
+  "manualType": "manual",
+  "name": "UADx Galaxy Tape Echo",
+  "others": "Arturia Tape-201",
+  "own": "Echo Clock",
+  "sub": "Delay",
+  "use": "Tape echo and spring"
+ },
+ "uadx-la-2-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-2A",
+    "w": "Models the LA-2A for the same smooth opto levelling."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3 (Opto style)",
+    "w": "A clean opto-style compression mode for similar smooth levelling."
+   }
+  ],
+  "based": "Teletronix LA-2",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "Tube, T4 opto cell",
+  "controls": "Peak reduction, gain",
+  "era": "Early 1960s",
+  "how": "About 10 ms attack; program-dependent two-stage release",
+  "howLabel": "Attack / release character",
+  "hw": "Teletronix LA-2A, Tube-Tech CL 1B",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419496124180",
+  "manualType": "manual",
+  "name": "UADx LA-2 Compressor",
+  "others": "Waves CLA-2A",
+  "own": "LALA",
+  "sub": "Optical",
+  "use": "Thick, slow leveling"
+ },
+ "uadx-la-2a-gray-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-2A",
+    "w": "Models the LA-2A for the same smooth opto levelling."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3 (Opto style)",
+    "w": "A clean opto-style compression mode for similar smooth levelling."
+   }
+  ],
+  "based": "Teletronix LA-2A Gray",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "Tube (12AX7, 12BH7, 6AQ5), T4 cell",
+  "controls": "Peak reduction, gain, Compress/Limit",
+  "era": "Mid-1960s",
+  "how": "About 10 ms attack; program-dependent two-stage release",
+  "howLabel": "Attack / release character",
+  "hw": "Warm Audio WA-2A",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419496124180",
+  "manualType": "manual",
+  "name": "UADx LA-2A Gray Compressor",
+  "others": "Waves CLA-2A",
+  "own": "LALA",
+  "sub": "Optical",
+  "use": "Middle-ground LA-2A"
+ },
+ "uadx-la-2a-silver-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-2A",
+    "w": "Models the LA-2A for the same smooth opto levelling."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3 (Opto style)",
+    "w": "A clean opto-style compression mode for similar smooth levelling."
+   }
+  ],
+  "based": "UREI LA-2A Silver",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "Tube, T4 opto cell",
+  "controls": "Peak reduction, gain, Compress/Limit",
+  "era": "Late 1960s",
+  "how": "About 10 ms attack; program-dependent two-stage release",
+  "howLabel": "Attack / release character",
+  "hw": "Teletronix LA-2A, Warm Audio WA-2A",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419496124180",
+  "manualType": "manual",
+  "name": "UADx LA-2A Silver Compressor",
+  "others": "Waves CLA-2A",
+  "own": "LALA",
+  "sub": "Optical",
+  "use": "Quickest LA-2A: vocals"
+ },
+ "uadx-la-2a-tube-compressor": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "CLA-2A",
+    "w": "Models the LA-2A for the same smooth opto levelling."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3 (Opto style)",
+    "w": "A clean opto-style compression mode for similar smooth levelling."
+   }
+  ],
+  "based": "Teletronix LA-2A",
+  "brand": "Universal Audio",
+  "category": "Compressors",
+  "circuit": "Tube, T4 opto cell",
+  "controls": "Peak reduction, gain",
+  "era": "1960s",
+  "how": "About 10 ms attack; program-dependent two-stage release",
+  "howLabel": "Attack / release character",
+  "hw": "Warm Audio WA-2A, Tube-Tech CL 1B",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/19378009641748-LA-2A-Tube-Compressor-Manual",
+  "manualType": "manual",
+  "name": "UADx LA-2A Tube Compressor",
+  "others": "Waves CLA-2A",
+  "own": "LALA",
+  "sub": "Optical",
+  "use": "Classic vocal and bass leveling"
+ },
+ "uadx-opal-morphing-synth": {
+  "alts": [
+   {
+    "m": "Xfer Records",
+    "n": "Serum 2",
+    "w": "Wavetable morphing synth for the same evolving sounds."
+   },
+   {
+    "m": "Vital Audio",
+    "n": "Vital",
+    "w": "Free wavetable synth with similar morphing."
+   }
+  ],
+  "brand": "Universal Audio",
+  "category": "Instruments & Multi-FX",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4421163605908-Opal-Morphing-Synthesizer-Manual",
+  "manualType": "manual",
+  "name": "UADx Opal Morphing Synth",
+  "others": "Xfer Serum",
+  "own": "PolyMAX",
+  "sub": "Instruments",
+  "use": "Morphing synth sounds"
+ },
+ "uadx-oxide-tape-recorder": {
+  "alts": [
+   {
+    "m": "Softube",
+    "n": "Tape",
+    "w": "A simple tape model for the same easy tape on tracks."
+   }
+  ],
+  "based": "UA original tape model",
+  "brand": "Universal Audio",
+  "category": "Saturation & Tape",
+  "controls": "Speed, EQ standard, input",
+  "how": "Tape compression",
+  "howLabel": "Harmonic character",
+  "hw": "Studer A80, Ampex ATR-102",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/11914703390740-Oxide-Tape-Recorder-Manual",
+  "manualType": "manual",
+  "name": "UADx Oxide Tape Recorder",
+  "others": "Softube Tape",
+  "own": "UADx Verve Analog Machines Essentials",
+  "sub": "Tape",
+  "use": "Easy tape on tracks"
+ },
+ "uadx-polymax-synth": {
+  "alts": [
+   {
+    "m": "Arturia",
+    "n": "Jup-8 V / Prophet-5 V",
+    "w": "Vintage polysynth emulations for the same classic poly sounds."
+   },
+   {
+    "m": "u-he",
+    "n": "Diva",
+    "w": "Analog-style polysynth with vintage character."
+   }
+  ],
+  "brand": "Universal Audio",
+  "category": "Instruments & Multi-FX",
+  "hw": "Sequential Prophet-5, Roland Juno-106",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/10207494851220-PolyMAX-Synth-Manual",
+  "manualType": "manual",
+  "name": "UADx PolyMAX Synth",
+  "others": "Arturia analog synths",
+  "own": "Opal",
+  "sub": "Instruments",
+  "use": "Vintage-style polysynth"
+ },
+ "uadx-pultec-eqp-1a-eq": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PuigTec EQP-1A",
+    "w": "Models the same EQP-1A, for the same low-end weight and air."
+   },
+   {
+    "m": "Softube",
+    "n": "Tube-Tech PE 1C",
+    "w": "Pultec-style passive tube EQ with the same broad shelving."
+   }
+  ],
+  "based": "Pultec EQP-1A",
+  "brand": "Universal Audio",
+  "category": "EQ",
+  "circuit": "Passive LC, tube make-up (12AX7/12AU7)",
+  "controls": "Low boost/atten, high boost with bandwidth, high atten",
+  "era": "1950s",
+  "how": "Passive LC, stepped; boost and cut on one band",
+  "howLabel": "EQ design",
+  "hw": "Warm Audio EQP-WA, Tube-Tech PE 1C, Manley Pultec EQP-1A",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/7183176266260-Pultec-Passive-EQ-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx Pultec EQP-1A EQ",
+  "others": "Waves PuigTec, Softube PE 1C",
+  "own": "Rare, POORTEC",
+  "sub": "Pultec style",
+  "use": "Low-end weight, air; mix bus and master"
+ },
+ "uadx-pultec-hlf-3c-eq": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "Clean high- and low-pass filters with any slope."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Volcano 3",
+    "w": "A dedicated filter plugin for the same smooth cleanup."
+   }
+  ],
+  "based": "Pultec HLF-3C",
+  "brand": "Universal Audio",
+  "category": "EQ",
+  "circuit": "Passive filters",
+  "controls": "Stepped HPF and LPF",
+  "era": "1960s",
+  "how": "Passive",
+  "howLabel": "EQ design",
+  "hw": "Pultec HLF-23C",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/7183176266260-Pultec-Passive-EQ-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx Pultec HLF-3C EQ",
+  "others": "any console filter",
+  "own": "bx_cleansweep Pro",
+  "sub": "Pultec style",
+  "use": "Smooth high/low-pass cleanup"
+ },
+ "uadx-pultec-meq-5-eq": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "PuigTec MEQ-5",
+    "w": "Models the same MEQ-5 midrange EQ."
+   },
+   {
+    "m": "Softube",
+    "n": "Tube-Tech ME 1B",
+    "w": "A passive tube midrange EQ with the same broad mid shaping."
+   }
+  ],
+  "based": "Pultec MEQ-5",
+  "brand": "Universal Audio",
+  "category": "EQ",
+  "circuit": "Passive LC, tube make-up",
+  "controls": "Low-mid peak, mid dip, high-mid peak",
+  "era": "1960s",
+  "how": "Passive LC, stepped; three mid bands",
+  "howLabel": "EQ design",
+  "hw": "Tube-Tech ME 1B",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/7183176266260-Pultec-Passive-EQ-Collection-Manual",
+  "manualType": "manual",
+  "name": "UADx Pultec MEQ-5 EQ",
+  "others": "Waves PuigTec MEQ",
+  "own": "API Vision, MERICA",
+  "sub": "Pultec style",
+  "use": "Midrange shaping on vocals, guitars"
+ },
+ "uadx-pure-plate-reverb": {
+  "alts": [
+   {
+    "m": "Universal Audio",
+    "n": "EMT 140",
+    "w": "UA's EMT 140 plate."
+   },
+   {
+    "m": "Valhalla DSP",
+    "n": "ValhallaPlate",
+    "w": "Plate reverb for the same vocals and snare."
+   }
+  ],
+  "based": "Studio plate reverb (EMT 140 style)",
+  "brand": "Universal Audio",
+  "category": "Delay Reverb & Space",
+  "controls": "Decay, tone, pre-delay",
+  "era": "1950s lineage",
+  "how": "Plate (algorithmic)",
+  "howLabel": "Engine",
+  "hw": "EMT 240",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/4419497304340-Pure-Plate-Reverb-Manual",
+  "manualType": "manual",
+  "name": "UADx Pure Plate Reverb",
+  "others": "UAD EMT 140",
+  "own": "Room041",
+  "sub": "Reverb",
+  "use": "Vocals and snare plate"
+ },
+ "uadx-vibe-analog-machines-essentials": {
+  "alts": [
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Quick tape and colour modules for the same instant vibe."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Decapitator",
+    "w": "Quick analog drive for similar colour."
+   }
+  ],
+  "brand": "Universal Audio",
+  "category": "Saturation & Tape",
+  "controls": "Machine modes, drive",
+  "how": "Tape and preamp saturation",
+  "howLabel": "Harmonic character",
+  "manual": "https://help.uaudio.com/hc/en-us/articles/25190283956500",
+  "manualType": "manual",
+  "name": "UADx Verve Analog Machines Essentials",
+  "others": "XLN RC-20",
+  "own": "UADx Oxide",
+  "sub": "Tape",
+  "use": "Quick tape and preamp color"
+ },
+ "unfiltered-audio-g8": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-G",
+    "w": "A detailed gate/expander with sidechain and lookahead."
+   },
+   {
+    "m": "Waves",
+    "n": "C1 Gate",
+    "w": "A simple gate for basic jobs."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "Dynamics Tools",
+  "how": "Threshold gate with sidechain filtering",
+  "howLabel": "Detection method",
+  "hw": "Drawmer DS201, Allison Kepex II",
+  "manual": "https://files.plugin-alliance.com/products/unfiltered_audio_g8/unfiltered_audio_g8_manual.pdf",
+  "manualType": "manual",
+  "name": "Unfiltered Audio G8",
+  "others": "FabFilter Pro-G",
+  "own": "DrGate",
+  "sub": "Gate / de-esser / resonance / riding",
+  "use": "Detailed gating"
+ },
+ "unfiltered-audio-zip": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-C 3",
+    "w": "Many compressor styles and sidechain options for creative uses."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "Devil-Loc Deluxe",
+    "w": "Extreme, creative compression and pumping."
+   }
+  ],
+  "brand": "Plugin Alliance",
+  "category": "Compressors",
+  "how": "Timing can be modulated",
+  "howLabel": "Attack / release character",
+  "manual": "https://files.plugin-alliance.com/products/unfiltered_audio_zip/unfiltered_audio_zip_manual_en.pdf",
+  "manualType": "manual",
+  "name": "Unfiltered Audio Zip",
+  "others": "FabFilter Pro-C 3",
+  "own": "Cenozoix",
+  "sub": "Multi-mode / modern",
+  "use": "Creative compression"
+ },
+ "ureq": {
+  "alts": [
+   {
+    "m": "Eventide",
+    "n": "EQ45",
+    "w": "A simple, broad parametric for the same easy moves."
+   },
+   {
+    "m": "Sonnox",
+    "n": "Oxford EQ",
+    "w": "A clean parametric for the same broad corrective moves."
+   }
+  ],
+  "based": "UREI 545/546 parametric EQ (stripped-down version)",
+  "brand": "Analog Obsession",
+  "category": "EQ",
+  "era": "1970s",
+  "how": "Active parametric, broad",
+  "howLabel": "EQ design",
+  "hw": "UREI 546",
+  "manual": "https://www.patreon.com/posts/88488633",
+  "manualType": "product",
+  "name": "UREQ",
+  "others": "Eventide EQ45",
+  "own": "MERICA",
+  "sub": "Console / vintage character",
+  "use": "Simple, broad parametric moves"
+ },
+ "valhallafreqecho": {
+  "alts": [
+   {
+    "m": "Soundtoys",
+    "n": "Crystallizer",
+    "w": "Pitched, granular echoes for similar sci-fi delays."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "EchoBoy",
+    "w": "Dub-style tape echoes for the same dub throws."
+   }
+  ],
+  "based": "Frequency shifter plus analog echo",
+  "brand": "Valhalla DSP",
+  "category": "Delay Reverb & Space",
+  "controls": "Shift, delay, feedback",
+  "how": "Frequency shifter inside a delay loop",
+  "howLabel": "Engine",
+  "hw": "Bode Frequency Shifter",
+  "manual": "https://valhalladsp.com/shop/delay/valhalla-freq-echo/",
+  "manualType": "product",
+  "name": "ValhallaFreqEcho",
+  "others": "Soundtoys Crystallizer",
+  "own": "Space Modulator",
+  "sub": "Delay",
+  "use": "Dub and sci-fi echoes"
+ },
+ "valhallaspacemodulator": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "MetaFlanger",
+    "w": "Flanging for the same modulation job."
+   },
+   {
+    "m": "Soundtoys",
+    "n": "PhaseMistress",
+    "w": "Phasing for similar sweeping modulation."
+   }
+  ],
+  "brand": "Valhalla DSP",
+  "category": "Modulation Pitch & Stereo",
+  "controls": " Multiple modes",
+  "how": "Short delay with feedback (flanger)",
+  "howLabel": "Modulation method",
+  "hw": "Eventide Instant Flanger, A/DA Flanger",
+  "manual": "https://valhalladsp.com/shop/modulation/valhalla-space-modulator/",
+  "manualType": "product",
+  "name": "ValhallaSpaceModulator",
+  "others": "Waves MetaFlanger",
+  "own": "FAN",
+  "sub": "Modulation / pitch",
+  "use": "Flanging and strange modulation"
+ },
+ "valhallasupermassive": {
+  "alts": [
+   {
+    "m": "Eventide",
+    "n": "Blackhole",
+    "w": "Huge, otherworldly reverbs for the same washes."
+   },
+   {
+    "m": "Valhalla DSP",
+    "n": "Shimmer",
+    "w": "Huge pitched reverb tails."
+   }
+  ],
+  "based": "Original algorithms",
+  "brand": "Valhalla DSP",
+  "category": "Delay Reverb & Space",
+  "controls": "Modes, warp, density, feedback",
+  "how": "Algorithmic delay/feedback networks",
+  "howLabel": "Engine",
+  "hw": "Eventide H9 (Blackhole), Strymon BigSky",
+  "manual": "https://valhalladsp.com/?p=427500",
+  "manualType": "manual",
+  "name": "ValhallaSupermassive",
+  "others": "Eventide Blackhole",
+  "own": "Utopia",
+  "sub": "Reverb",
+  "use": "Huge washes and echoes"
+ },
+ "valhallavintageverb": {
+  "alts": [
+   {
+    "m": "Lexicon",
+    "n": "PCM Native Reverb Bundle",
+    "w": "Lexicon's classic digital reverbs."
+   },
+   {
+    "m": "Universal Audio",
+    "n": "Lexicon 224",
+    "w": "Models the classic digital unit VintageVerb draws on."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-R 2",
+    "w": "A clean, flexible mix reverb for the same everyday duty."
+   }
+  ],
+  "based": "Classic digital reverb hardware character",
+  "brand": "Valhalla DSP",
+  "category": "Delay Reverb & Space",
+  "controls": "Reverb modes and color modes",
+  "era": "1970s-80s",
+  "how": "Algorithmic with vintage colour modes",
+  "howLabel": "Engine",
+  "hw": "Lexicon 224, EMT 250",
+  "manual": "https://valhalladsp.com/2023/02/10/valhallavintageverb-the-modes/",
+  "manualType": "manual",
+  "name": "ValhallaVintageVerb",
+  "others": "Lexicon PCM Native, UAD Lexicon 224",
+  "own": "BM60",
+  "sub": "Reverb",
+  "use": "Go-to mix reverb"
+ },
+ "varimoon": {
+  "alts": [
+   {
+    "m": "Pulsar Audio",
+    "n": "Pulsar Mu",
+    "w": "A vari-mu tube compressor for the same bus and vocal glue."
+   },
+   {
+    "m": "Waves",
+    "n": "PuigChild 660",
+    "w": "Models the Fairchild 660 that VariMoon's style follows."
+   }
+  ],
+  "based": "Esoteric Audio Research (EAR) 660, Fairchild-style",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Variable-mu tube",
+  "controls": "Extra features added",
+  "era": "Modern take on 1950s design",
+  "how": "Time-constant switch; ratio rises with level",
+  "howLabel": "Attack / release character",
+  "hw": "EAR 660, Fairchild 660, Manley Variable Mu",
+  "manual": "https://www.patreon.com/posts/varimoon-34323360",
+  "manualType": "product",
+  "name": "VariMoon",
+  "others": "Fairchild plugins",
+  "own": "MuChild",
+  "sub": "Vari-mu / tube",
+  "use": "660-style bus and vocal compression"
+ },
+ "vhs": {
+  "alts": [
+   {
+    "m": "BABY Audio",
+    "n": "Super VHS",
+    "w": "VHS-style texture and wobble for the same warbly sound."
+   },
+   {
+    "m": "XLN Audio",
+    "n": "RC-20 Retro Color",
+    "w": "Wobble and noise for similar tape textures."
+   }
+  ],
+  "based": "VHS tape",
+  "brand": "Audio Hertz",
+  "category": "Lo-Fi & Creative",
+  "controls": "Wobble, hiss, grit",
+  "era": "1980s-90s",
+  "how": "Wow, hiss and bandwidth loss",
+  "howLabel": "Degradation method",
+  "hw": "Consumer VHS decks",
+  "manual": "https://audiohertz.com/manual-files/Audio-Hertz_VHS-Manual.pdf",
+  "manualType": "manual",
+  "name": "VHS",
+  "others": "XLN RC-20, BABY Audio Super VHS",
+  "own": "Wow Control",
+  "sub": "Lo-fi / sample rate",
+  "use": "Warbly home-video texture"
+ },
+ "warp": {
+  "alts": [
+   {
+    "m": "Image-Line",
+    "n": "Gross Beat",
+    "w": "Time and volume manipulation for the same speed-up and slow-down effects."
+   },
+   {
+    "m": "Cableguys",
+    "n": "HalfTime",
+    "w": "Half-speed playback effects for the same slow-down feel."
+   },
+   {
+    "m": "BABY Audio",
+    "n": "Transit 2",
+    "w": "The full transition suite Warp comes from."
+   }
+  ],
+  "based": "Transit 2 module",
+  "brand": "BABY Audio",
+  "category": "Lo-Fi & Creative",
+  "era": "2024",
+  "how": "Varispeed and time-stretch",
+  "howLabel": "Degradation method",
+  "manual": "https://babyaud.io/freebies",
+  "manualType": "product",
+  "name": "Warp",
+  "others": "Image-Line Gross Beat, Cableguys HalfTime",
+  "own": "Pitch Drift",
+  "sub": "Filter / weird",
+  "use": "Speed-up and slow-down effects"
+ },
+ "yala": {
+  "alts": [
+   {
+    "m": "Waves",
+    "n": "Abbey Road RS124",
+    "w": "Models the EMI RS124, built from the same Altec 436 design."
+   },
+   {
+    "m": "Pulsar Audio",
+    "n": "Pulsar Mu",
+    "w": "Vari-mu tube compression for the same vintage limiting."
+   }
+  ],
+  "based": "Altec 436C / EMI RS124",
+  "brand": "Analog Obsession",
+  "category": "Compressors",
+  "circuit": "Variable-mu tube",
+  "controls": "Extra features added",
+  "era": "1950s-60s",
+  "how": "Soft knee; ratio rises with level",
+  "howLabel": "Attack / release character",
+  "hw": "Retro Instruments 176",
+  "manual": "https://www.patreon.com/posts/yala-34323384",
+  "manualType": "product",
+  "name": "YALA",
+  "others": "Waves Abbey Road RS124",
+  "own": "ATONE",
+  "sub": "Vari-mu / tube",
+  "use": "Vintage limiting: drums, vocals"
+ },
+ "zl-equalizer-2": {
+  "alts": [
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4",
+    "w": "The same do-everything parametric and dynamic EQ role."
+   },
+   {
+    "m": "Waves",
+    "n": "F6 Floating-Band Dynamic EQ",
+    "w": "Dynamic EQ bands for the same level-dependent fixes."
+   }
+  ],
+  "brand": "ZL",
+  "category": "EQ",
+  "controls": "Analyzer",
+  "how": "Digital parametric with dynamic bands",
+  "howLabel": "EQ design",
+  "manual": "https://zl-audio.github.io/plugins/zlequalizer2/manual/",
+  "manualType": "manual",
+  "name": "ZL Equalizer 2",
+  "others": "FabFilter Pro-Q 4",
+  "own": "TDR Nova",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Do-everything parametric and dynamic EQ"
+ },
+ "zl-spectrum-equalizer": {
+  "alts": [
+   {
+    "m": "oeksound",
+    "n": "soothe2",
+    "w": "Automatic resonance suppression across many bands, for the same fine tonal fixes."
+   },
+   {
+    "m": "FabFilter",
+    "n": "Pro-Q 4 (spectral dynamics)",
+    "w": "Spectral dynamics mode tames many narrow resonances at once."
+   },
+   {
+    "m": "Sonible",
+    "n": "smart:EQ 4",
+    "w": "An AI-assisted EQ that makes many small corrective moves."
+   }
+  ],
+  "brand": "ZL",
+  "category": "EQ",
+  "how": "Spectral EQ",
+  "howLabel": "EQ design",
+  "manual": "https://zl-audio.github.io/plugins/zlspeceq/manual/",
+  "manualType": "manual",
+  "name": "ZL Spectrum Equalizer",
+  "others": "oeksound soothe2",
+  "own": "ZL Equalizer 2, ANINA",
+  "sub": "Digital / dynamic / surgical",
+  "use": "Fine, many-band tone fixes"
+ }
+}

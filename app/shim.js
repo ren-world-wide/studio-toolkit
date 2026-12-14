@@ -97,11 +97,16 @@
   const win = T.window.getCurrentWindow();
   window.APP = {
     popwin: label === "popup",
+    keywin: label === "keys",
     invoke,
     listen,
     togglePopWin() {
       if (this.popwin) return win.close();
       return invoke("popup_open");
+    },
+    toggleKeysWin() {
+      if (this.keywin) return win.close();
+      return invoke("keys_open");
     },
     closeWin() { return win.close(); },
     dragWin() { return win.startDragging(); },
@@ -121,4 +126,5 @@
   }, true);
 
   if (window.APP.popwin) document.documentElement.classList.add("popwin");
+  if (window.APP.keywin) document.documentElement.classList.add("keywin");
 })();

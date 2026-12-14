@@ -7,3 +7,15 @@ html.popwin :is(header.top,nav.tabs,#main,#eod,#kfloat,#kfgrip,#tgrip,#echg,.kti
 html.popwin .tpanel{position:fixed;border-radius:0;box-shadow:none!important}
 html.popwin .tpanel .tbar .thead{cursor:default}
 html.popwin .tpanel .tbar .thead b,html.popwin .tpanel .tbar .thead .note,html.popwin .tpanel .tbar .thead .tptot{-webkit-user-select:none;user-select:none}
+
+/* Keys pop-out window (html.keywin): the floating keyboard alone, filling its own always-on-top
+   window. Drag it by the tab row; the × in the top right corner closes the window. */
+html.keywin,html.keywin body{background:#262626;overflow:hidden}
+html.keywin body::before{display:none}
+html.keywin :is(header.top,nav.tabs,#main,#eod,#tpanel,#tgrip,#kfgrip,#echg,.ktip){display:none!important}
+html.keywin .kfloat{border-radius:0;box-shadow:none!important}
+html.keywin .kftabs button[data-kftab]{-webkit-user-select:none;user-select:none}
+/* The close × matches the timer pop-out's × (26px .xbtn drawn at the popup's 90% scale), and sits
+   in the top right corner; the tab row keeps room for it so tabs never run under it. */
+html.keywin .kftabs{position:relative;padding-right:46px}
+html.keywin .kftabs .kfclose{position:absolute;top:11.5px;right:12px;margin:0;min-width:26px;height:26px;min-height:26px;padding:0;display:inline-grid;place-items:center;font-size:12px;zoom:.9}

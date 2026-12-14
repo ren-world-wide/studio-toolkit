@@ -141,12 +141,43 @@ const MOCK = label => `
   // × closes the pop-out window, ⧉ in the pop-out too
   await pop.click("#tpanel [data-tclose]");
   ok("pop-out × closes its window", calls.some(c => c[0] === "popup" && c[1] === "__close"));
-  await pop.click("#tpanel [data-tfloat]");
-  ok("pop-out ⧉ closes its window", calls.filter(c => c[0] === "popup" && c[1] === "__close").length >= 2);
+  ok("pop-out has no ↙ button (the × closes it)", (await pop.$$("#tpanel [data-tfloat]")).length === 0);
+  ok("pop-out × sits at the right end of the title row", await pop.evaluate(() => { const x = document.querySelector("#tpanel .thead [data-tclose]").getBoundingClientRect(), h = document.querySelector("#tpanel .thead").getBoundingClientRect(); return h.right - x.right < 14; }));
   // dragging the title bar moves the native window
   const hb = await pop.$eval("#tpanel .thead b", e => { const r = e.getBoundingClientRect(); return [r.left + 5, r.top + r.height / 2]; });
   await pop.mouse.move(hb[0], hb[1]); await pop.mouse.down(); await pop.mouse.up();
   ok("pop-out title bar drags the window", calls.some(c => c[0] === "popup" && c[1] === "__drag"));
+
+  // ---- keys pop-out window ----
+  await main.goto(url + "#keys"); await main.waitForSelector("[data-kpop]");
+  await main.click("[data-kpop]");
+  ok("keys pop-out button asks the app for the keys window", calls.some(c => c[0] === "main" && c[1] === "keys_open"));
+  ok("main window shows no in-page floating keyboard", await main.$eval("#kfloat", k => k.hidden));
+  const keys = await openWin("keys", { width: 860, height: 520 });
+  await keys.waitForSelector("#kfloat:not([hidden]) .key");
+  const kg = await keys.evaluate(() => { const r = document.getElementById("kfloat").getBoundingClientRect(); return [r.left, r.top, r.width, r.height, innerWidth, innerHeight]; });
+  ok("keys window: keyboard fills the window", Math.abs(kg[0]) < 1 && Math.abs(kg[1]) < 1 && Math.abs(kg[2] - kg[4]) <= 2 && Math.abs(kg[3] - kg[5]) <= 2, JSON.stringify(kg));
+  ok("keys window: only the keyboard shows", await keys.evaluate(() => ["header.top", "nav.tabs", "#main", "#kfgrip", "#tpanel"].every(q => { const e = document.querySelector(q); return !e || getComputedStyle(e).display === "none"; })));
+  ok("keys window: no ↙ dock button", (await keys.$$("#kfloat svg path[d^='M2.5 6.5']")).length === 0);
+  const kx = await keys.evaluate(() => { const x = document.querySelector("#kfloat .kfclose"), r = x.getBoundingClientRect(), t = document.querySelector("#kfloat .kftabs").getBoundingClientRect(), cs = getComputedStyle(x);
+    const tabs = [...document.querySelectorAll("#kfloat [data-kftab]")].map(b => b.getBoundingClientRect());
+    return { txt: x.textContent, top: r.top - t.top, right: innerWidth - r.right, w: r.width, h: r.height, overlap: tabs.some(b => b.right > r.left - 4 && b.top < r.bottom && b.bottom > r.top), color: cs.color, border: cs.borderColor, font: cs.fontSize }; });
+  ok("keys window: × in the top right corner, clear of the tabs", kx.txt === "×" && kx.top < 14 && kx.right < 16 && !kx.overlap, JSON.stringify(kx));
+  const px = await pop.evaluate(() => { const x = document.querySelector("#tpanel .thead [data-tclose]"), r = x.getBoundingClientRect(), cs = getComputedStyle(x); return { w: r.width, h: r.height, color: cs.color, border: cs.borderColor }; });
+  ok("keys window: × looks like the timer pop-out's ×", Math.abs(kx.w - px.w) < 1.5 && Math.abs(kx.h - px.h) < 1.5 && kx.color === px.color && kx.border === px.border, JSON.stringify(px));
+  if (SHOTS) await keys.screenshot({ path: path.join(SHOTS, "keys-popout.png") });
+  await keys.click("#kfloat [data-kftab]:nth-child(3)");
+  ok("keys window: tabs still switch groups", await keys.evaluate(() => document.querySelectorAll("#kfloat .key.dim").length > 0));
+  const tb = await keys.$eval("#kfloat .kftabs", e => { const r = e.getBoundingClientRect(); return [r.right - 80, r.bottom - 3]; });
+  await keys.mouse.move(tb[0], tb[1]); await keys.mouse.down(); await keys.mouse.up();
+  ok("keys window: tab row drags the window", calls.some(c => c[0] === "keys" && c[1] === "__drag"));
+  await keys.setViewportSize({ width: 600, height: 380 }); await keys.waitForTimeout(200);
+  const kg2 = await keys.evaluate(() => { const r = document.getElementById("kfloat").getBoundingClientRect(); return [r.width, r.height, innerWidth, innerHeight]; });
+  ok("keys window: keyboard follows a window resize", Math.abs(kg2[0] - kg2[2]) <= 2 && Math.abs(kg2[1] - kg2[3]) <= 2, JSON.stringify(kg2));
+  if (SHOTS) await keys.screenshot({ path: path.join(SHOTS, "keys-popout-small.png") });
+  await keys.click("#kfloat .kfclose");
+  ok("keys window: × closes the window", calls.some(c => c[0] === "keys" && c[1] === "__close"));
+  ok("no script errors (keys)", keys.errs.length === 0, keys.errs.slice(0, 3).join(" | "));
 
   // ---- edits fold into the JSON files ----
   await main.waitForTimeout(900);

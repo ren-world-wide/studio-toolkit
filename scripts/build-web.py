@@ -27,7 +27,7 @@ function tGoMain(id){S.tOpen=false;if(id!=="pin"){S.pjsel=id;S.pjClosed.delete(i
    Checks removed in edit mode stay in projects.json marked "retired":true, so logged time keeps
    its check. Only the main window writes. */
 let appFoldT=null;const appFoldLast={};
-function appFoldSoon(){if(!window.APP||APP.popwin)return;clearTimeout(appFoldT);appFoldT=setTimeout(appFold,600)}
+function appFoldSoon(){if(!window.APP||APP.popwin||APP.keywin)return;clearTimeout(appFoldT);appFoldT=setTimeout(appFold,600)}
 function appFold(){
   if(!S.loaded.edits)return;
   const F={pt:"protools.json",guide:"guide.json",wf:"workflow.json",pj:"projects.json"};
@@ -58,6 +58,9 @@ if(window.APP){
     },true);
     document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!S.tPick)e.stopPropagation()},true);
     renderTimer();
+  }else if(APP.keywin){
+    S.kFloat={...(S.kFloat||{}),on:true};
+    renderKF();
   }else{
     APP.listen("main-cmd",e=>{const c=e.payload||{},a=c.args||[];
       if(c.fn==="tgo")tGoMain(a[0]);
@@ -79,7 +82,7 @@ PATCHES = [
     ('else if("tfloat" in d)tFloatToggle();',
      'else if("tfloat" in d){if(window.APP){if(!APP.popwin){S.tOpen=false;renderTimer()}APP.togglePopWin()}else tFloatToggle()}'),
     ('function tCanFloat(){return document.documentElement.clientWidth>600}',
-     'function tCanFloat(){if(window.APP)return true;return document.documentElement.clientWidth>600}'),
+     'function tCanFloat(){if(window.APP)return !APP.popwin;return document.documentElement.clientWidth>600}'),
     ('function tFloating(){return !!(S.tFloat&&S.tFloat.on&&tCanFloat())}',
      'function tFloating(){if(window.APP)return APP.popwin;return !!(S.tFloat&&S.tFloat.on&&tCanFloat())}'),
     ('aria-label="${tFloating()?"Dock the popup under the timer":"Float the popup: move and resize it"}" title="${tFloating()?"Dock under the timer":"Float: move and resize"}"',
@@ -102,6 +105,23 @@ PATCHES = [
     # Popup "Project" button: the main window opens the project (see tGoMain in HOOK).
     ('else if(d.tgo){S.tOpen=false;if(d.tgo!=="pin"){S.pjsel=d.tgo;S.pjClosed.delete(d.tgo);const cur=(p=>p&&curItem(p))(S.projects.find(x=>x.id===d.tgo));if(cur){S.pjwfClosed.delete(d.tgo+"|"+cur.w.id);S.pjgOpen.add(d.tgo+"|"+cur.g.id);S.pjScroll=`[data-pgk="${CSS.escape(d.tgo+"|"+cur.g.id)}"]`}}renderTimer();go("projects")}',
      'else if(d.tgo){if(window.APP&&APP.popwin)APP.toMain("tgo",[d.tgo]);else tGoMain(d.tgo)}'),
+    # Keys pop-out: in the app the floating keyboard is its own native window ("keys"), so it can
+    # leave the main window like the timer. The keyboard fills that window; drag it by the tab row.
+    ('else if("kpop" in d){kfToggle(true)}',
+     'else if("kpop" in d){if(window.APP)APP.toggleKeysWin();else kfToggle(true)}'),
+    ('function kfOn(){return !!(',
+     'function kfOn(){if(window.APP)return !!APP.keywin;return !!('),
+    ('function kfClamp(b){',
+     'function kfClamp(b){if(window.APP&&APP.keywin){b.x=0;b.y=0;b.w=document.documentElement.clientWidth;b.h=innerHeight;return b}'),
+    ('const start=(e,mode,el)=>{if(!kfOn())return;',
+     'const start=(e,mode,el)=>{if(!kfOn())return;if(window.APP&&APP.keywin){if(mode==="move"){e.preventDefault();APP.dragWin()}return}'),
+    # The keys window gets a close × (styled like the timer pop-out's) in its top right corner.
+    ('<button class="xbtn kfdock" data-kfdock aria-label="Put the keyboard back on the page" title="Back on the page">',
+     '${window.APP?`<button class="xbtn kfclose" data-kfdock aria-label="Close the keys window" title="Close">×</button>`:`<button class="xbtn kfdock" data-kfdock aria-label="Put the keyboard back on the page" title="Back on the page">'),
+    ('stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="kfbody">',
+     'stroke-linecap="round" stroke-linejoin="round"/></svg></button>`}</div><div class="kfbody">'),
+    ('else if("kfdock" in d)kfToggle(false)});',
+     'else if("kfdock" in d){if(window.APP)APP.closeWin();else kfToggle(false)}});'),
     # Edits are folded into the JSON files whenever they change.
     ('  PIX=null;GLX=null;\n}\nfunction eApplyGroup(',
      '  PIX=null;GLX=null;\n  if(typeof appFoldSoon==="function")appFoldSoon();\n}\nfunction eApplyGroup('),

@@ -118,7 +118,7 @@ fn open_popup(app: &AppHandle) -> tauri::Result<()> {
         .shadow(true)
         .resizable(true)
         .always_on_top(true)
-        .visible_on_all_workspaces(true)
+        // Not on every Space (René): it stays on the Space it is on, and can still move to any display.
         // Let the page's own drag and drop (edit-mode reordering) work.
         .disable_drag_drop_handler()
         .build()?;

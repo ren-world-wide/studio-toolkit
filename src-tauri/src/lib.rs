@@ -2,7 +2,8 @@
 //!
 //! The toolkit page (web/, built from the artifact by scripts/build-web.py) runs in a native
 //! window. Its data lives in plain JSON files on this Mac (see store.rs), not in browser storage.
-//! The timer popup can pop out into its own always-on-top window ("popup") that shares the data.
+//! The timer popup can pop out into its own always-on-top window ("popup") that shares the data,
+//! and so can the Pro Tools keyboard ("keys").
 
 mod store;
 
@@ -51,6 +52,11 @@ fn popup_open(app: AppHandle) -> Res<()> {
     open_popup(&app).map_err(|e| e.to_string())
 }
 
+#[tauri::command]
+fn keys_open(app: AppHandle) -> Res<()> {
+    open_keys(&app).map_err(|e| e.to_string())
+}
+
 /// The pop-out asks the main window to do something (open a project, jump to a check).
 #[tauri::command]
 fn main_cmd(app: AppHandle, cmd: Value) -> Res<()> {
@@ -77,16 +83,23 @@ fn ui_path(app: &AppHandle) -> PathBuf {
     data_root(app).join("ui.json")
 }
 
-fn set_popup_remembered(app: &AppHandle, open: bool) {
-    let _ = std::fs::write(ui_path(app), json!({ "popupOpen": open }).to_string());
-}
-
-fn popup_remembered(app: &AppHandle) -> bool {
+/// Which pop-out windows were open when the app last ran ("popupOpen", "keysOpen").
+fn ui_read(app: &AppHandle) -> Value {
     std::fs::read_to_string(ui_path(app))
         .ok()
         .and_then(|t| serde_json::from_str::<Value>(&t).ok())
-        .and_then(|v| v.get("popupOpen").and_then(Value::as_bool))
-        .unwrap_or(false)
+        .filter(Value::is_object)
+        .unwrap_or_else(|| json!({}))
+}
+
+fn set_remembered(app: &AppHandle, key: &str, open: bool) {
+    let mut ui = ui_read(app);
+    ui[key] = json!(open);
+    let _ = std::fs::write(ui_path(app), ui.to_string());
+}
+
+fn remembered(app: &AppHandle, key: &str) -> bool {
+    ui_read(app).get(key).and_then(Value::as_bool).unwrap_or(false)
 }
 
 fn open_popup(app: &AppHandle) -> tauri::Result<()> {
@@ -105,11 +118,34 @@ fn open_popup(app: &AppHandle) -> tauri::Result<()> {
         .shadow(true)
         .resizable(true)
         .always_on_top(true)
-        .visible_on_all_workspaces(true)
+        // Not on every Space (René): it stays on the Space it is on, and can still move to any display.
         // Let the page's own drag and drop (edit-mode reordering) work.
         .disable_drag_drop_handler()
         .build()?;
-    set_popup_remembered(app, true);
+    set_remembered(app, "popupOpen", true);
+    Ok(())
+}
+
+/// The Pro Tools keys pop-out: the floating keyboard in its own always-on-top window, so it can sit
+/// over Pro Tools on any display, like the timer pop-out.
+fn open_keys(app: &AppHandle) -> tauri::Result<()> {
+    if let Some(w) = app.get_webview_window("keys") {
+        w.unminimize()?;
+        w.show()?;
+        w.set_focus()?;
+        return Ok(());
+    }
+    WebviewWindowBuilder::new(app, "keys", WebviewUrl::App("index.html".into()))
+        .title("Studio Toolkit keys")
+        .inner_size(860.0, 520.0)
+        .min_inner_size(520.0, 340.0)
+        .decorations(false)
+        .shadow(true)
+        .resizable(true)
+        .always_on_top(true)
+        // Like the timer: stays on its own Space, can move to any display.
+        .build()?;
+    set_remembered(app, "keysOpen", true);
     Ok(())
 }
 
@@ -230,6 +266,7 @@ fn build_menu(app: &AppHandle) -> tauri::Result<Menu<tauri::Wry>> {
         true,
         &[
             &MenuItem::with_id(app, "popup", "Timer Pop-out", true, None::<&str>)?,
+            &MenuItem::with_id(app, "keys", "Keys Pop-out", true, None::<&str>)?,
             &sep()?,
             &PredefinedMenuItem::minimize(app, None)?,
             &PredefinedMenuItem::maximize(app, None)?,
@@ -263,11 +300,17 @@ pub fn run() {
                 "popup" => {
                     let _ = open_popup(app);
                 }
+                "keys" => {
+                    let _ = open_keys(app);
+                }
                 _ => {}
             });
 
-            if popup_remembered(&handle) {
+            if remembered(&handle, "popupOpen") {
                 let _ = open_popup(&handle);
+            }
+            if remembered(&handle, "keysOpen") {
+                let _ = open_keys(&handle);
             }
             Ok(())
         })
@@ -276,7 +319,8 @@ pub fn run() {
                 let app = window.app_handle();
                 match window.label() {
                     // Closing the pop-out by hand: don't reopen it next launch.
-                    "popup" => set_popup_remembered(app, false),
+                    "popup" => set_remembered(app, "popupOpen", false),
+                    "keys" => set_remembered(app, "keysOpen", false),
                     // Closing the main window quits the app (the pop-out goes with it).
                     "main" => {
                         let _ = app.save_window_state(StateFlags::all());
@@ -286,7 +330,7 @@ pub fn run() {
                 }
             }
         })
-        .invoke_handler(tauri::generate_handler![db_load, db_write, content_write, popup_open, main_cmd, open_url])
+        .invoke_handler(tauri::generate_handler![db_load, db_write, content_write, popup_open, keys_open, main_cmd, open_url])
         .build(tauri::generate_context!())
         .expect("error while building Studio Toolkit");
 

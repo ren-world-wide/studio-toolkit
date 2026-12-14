@@ -127,7 +127,7 @@ fn open_popup(app: &AppHandle) -> tauri::Result<()> {
 }
 
 /// The Pro Tools keys pop-out: the floating keyboard in its own always-on-top window, so it can sit
-/// over Pro Tools on any display or Space, like the timer pop-out.
+/// over Pro Tools on any display, like the timer pop-out.
 fn open_keys(app: &AppHandle) -> tauri::Result<()> {
     if let Some(w) = app.get_webview_window("keys") {
         w.unminimize()?;
@@ -143,7 +143,7 @@ fn open_keys(app: &AppHandle) -> tauri::Result<()> {
         .shadow(true)
         .resizable(true)
         .always_on_top(true)
-        .visible_on_all_workspaces(true)
+        // Like the timer: stays on its own Space, can move to any display.
         .build()?;
     set_remembered(app, "keysOpen", true);
     Ok(())

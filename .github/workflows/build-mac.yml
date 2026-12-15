@@ -35,7 +35,9 @@ jobs:
 
   mac:
     needs: test
-    runs-on: macos-latest
+    # Intel Mac pool: the Apple Silicon (macos-latest) pool turned the 0.2.0 build away 7 times
+    # for capacity (Dec 14-15 2026). The build is still universal (Apple Silicon + Intel).
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
